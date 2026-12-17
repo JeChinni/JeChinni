@@ -93,11 +93,12 @@
     if (!qs.length) return;   // niente domande: resta sull'elenco
     st = {
       id, nome, arg, cur: 0, done: false,
-      timed: !arg && !$('notime').checked,   // in allenamento (e negli esercizi per argomento) ogni risposta viene corretta subito
+      timed: !arg && !$('notime').checked,   // in allenamento (e negli esercizi per argomento) ogni risposta viene corretta subito, e se sbagli puoi riprovare
       t0: Date.now(),
-      // visto: la risposta è già stata corretta, e non si può più cambiare
-      items: qs.map(q => ({ q, opts: mescola([...new Set([q.esatta, ...q.sbagliate.map(r => r.risposta)])]), ans: null, visto: false }))
+      // provate: le risposte sbagliate già tentate (si azzerano con "Togli risposta"); errori: quante risposte sbagliate diverse hai dato in tutto; visto: la domanda è chiusa (trovata la giusta o mostrata la soluzione), non si cambia più
+      items: qs.map(q => ({ q, opts: mescola([...new Set([q.esatta, ...q.sbagliate.map(r => r.risposta)])]), ans: null, provate: [], errori: 0, visto: false }))
     };
+    $('solve').hidden = st.timed;   // "Mostra soluzione" c'è solo in allenamento
     $('tname').textContent = nome;
     clearInterval(tick);
     tick = setInterval(aggiornaTimer, 500);
@@ -118,7 +119,7 @@
   function disegnaNumeri() {
     const bottone = i => {
       const x = st.items[i], data = x.ans != null;
-      const esito = x.visto ? (esatta(x) ? 'giusta' : 'sbagliata') : '';
+      const esito = data && (x.visto || x.provate.length) ? (esatta(x) ? 'giusta' : 'sbagliata') : '';   // solo in allenamento: nel test a tempo non c'è correzione
       return `<button type="button" class="${data ? 'data' : ''} ${esito}" data-i="${i}"${i === st.cur ? ' aria-current="step"' : ''} aria-label="Domanda ${i + 1}${esito ? ', risposta ' + esito : data ? ', risposta data' : ''}">${i + 1}</button>`;
     };
     const idx = st.items.map((_, i) => i);
@@ -145,71 +146,101 @@
     $('submit').textContent = 'Consegna';
   }
 
+  const ultima = () => st.cur === st.items.length - 1;
+
   function disegnaDomanda() {
     const it = st.items[st.cur], q = it.q, N = st.items.length;
+    const fuoco = document.activeElement;   // se il pulsante che ha il cursore sparisce o si disattiva, il cursore non va perso
     rimettiConsegna();
     disegnaNumeri();
     $('kind').textContent = `Domanda ${st.cur + 1} di ${N}` +
       (st.arg ? '' : (morf(q) ? ' · Morfologia (10 punti)' : ' · Sintassi (1 punto)'));
     $('qtext').innerHTML = q.domanda;
     $('opts').innerHTML = it.opts.map((o, i) => {
-      // Dopo la risposta (allenamento): la giusta in verde e quella scelta sbagliata in rosso e barrata
-      const giusta = it.visto && o === q.esatta, sbagliata = it.visto && it.ans === o && o !== q.esatta;
+      // Allenamento: le risposte sbagliate già provate in rosso e barrate; a domanda chiusa anche la giusta in verde
+      const giusta = it.visto && o === q.esatta, sbagliata = it.provate.includes(o);
       const cls = ['opt', giusta && 'giusta', sbagliata && 'sbagliata', it.visto && 'bloccata'].filter(Boolean).join(' ');
       return `<label class="${cls}"><input type="radio" name="risposta" value="${i}"${it.ans === o ? ' checked' : ''}${it.visto ? ' disabled' : ''}><span>${o}</span></label>`;
     }).join('');
-    if (st.timed) {
-      // Test a tempo: scegliere una risposta non ridisegna le opzioni, così con le frecce della tastiera non si perde il segno
-      for (const r of $('opts').querySelectorAll('input')) r.onchange = () => {
-        it.ans = it.opts[+r.value];
-        rimettiConsegna();
-        disegnaNumeri();
-      };
-    } else if (!it.visto) {
-      // Allenamento: scegliere una risposta la corregge subito, poi si blocca
-      const conferma = r => {
-        if (it.visto) return;
-        it.ans = it.opts[+r.value];
-        it.visto = true;
-        disegnaDomanda();
-        $('next').focus();   // le risposte si bloccano: il cursore passa a "Successiva"
-      };
-      let freccia = false;   // con le frecce il browser sposta il segno da solo: lì si sceglie e basta, la conferma è Invio o Spazio
-      $('opts').onkeydown = e => {
-        freccia = e.key.startsWith('Arrow');
-        const r = $('opts').querySelector('input:checked');
-        if ((e.key === 'Enter' || e.key === ' ') && r) { e.preventDefault(); conferma(r); }
-      };
-      $('opts').onkeyup = () => { freccia = false; };
-      for (const lab of $('opts').querySelectorAll('label')) lab.onclick = e => {
-        if (e.detail > 0) conferma(lab.querySelector('input'));   // mouse o tocco, sul pallino o sul testo
-      };
-      for (const r of $('opts').querySelectorAll('input')) r.onchange = () => { if (!freccia) conferma(r); };
-    } else {
-      $('opts').onkeydown = $('opts').onkeyup = null;
-    }
     disegnaAiuto();
-    $('clear').hidden = !st.timed;
+    $('clear').disabled = it.visto || (!st.timed && it.ans == null);   // in allenamento ha senso solo se c'è una risposta da togliere
+    $('solve').disabled = it.visto;
     $('prev').disabled = st.cur === 0;
-    $('next').textContent = st.cur === N - 1 ? 'Fine' : 'Successiva >>';
+    $('next').hidden = ultima();   // all'ultima domanda non c'è altro: si finisce con "Consegna"
+    if (fuoco === $('next') && $('next').hidden) $('prev').focus();
+    else if (fuoco === $('prev') && $('prev').disabled) $('next').focus();
+    else if (fuoco === $('clear') && $('clear').disabled) $('opts').querySelector('input').focus();
   }
 
-  // La riga sotto la domanda, in allenamento: esatta o sbagliata, e perché
+  // Dopo la risposta il cursore passa a "Successiva" (all'ultima domanda a "Consegna")
+  function vaiAvanti() {
+    (ultima() ? $('submit') : $('next')).focus();
+  }
+
+  // La domanda è chiusa: trovata la risposta giusta, o mostrata la soluzione
+  function chiudi(it) {
+    it.visto = true;
+    disegnaDomanda();
+    vaiAvanti();
+  }
+
+  // Allenamento: scegliere una risposta la corregge subito. La giusta chiude la domanda; la sbagliata diventa rossa e puoi riprovare
+  function valuta(r) {
+    const it = st.items[st.cur], scelta = it.opts[+r.value];
+    if (it.visto || scelta === it.ans) return;
+    it.ans = scelta;
+    if (scelta === it.q.esatta) return chiudi(it);
+    if (!it.provate.includes(scelta)) { it.provate.push(scelta); it.errori++; }
+    disegnaDomanda();
+    $('opts').querySelector('input:checked').focus();   // le opzioni sono state ridisegnate: il cursore resta sulla risposta scelta
+  }
+
+  // Le risposte: un solo gruppo di gestori, che guarda sempre la domanda in corso
+  let freccia = false;   // con le frecce il browser sposta il segno da solo: lì si sceglie e basta, la conferma è Invio o Spazio
+  $('opts').onkeydown = e => {
+    freccia = e.key.startsWith('Arrow');
+    if (!st.timed && (e.key === 'Enter' || e.key === ' ') && e.target.type === 'radio') { e.preventDefault(); valuta(e.target); }
+  };
+  $('opts').onkeyup = () => { freccia = false; };
+  $('opts').onchange = e => {
+    if (!st.timed) { if (!freccia) valuta(e.target); return; }
+    // Test a tempo: scegliere una risposta non ridisegna le opzioni, così con le frecce della tastiera non si perde il segno
+    const it = st.items[st.cur];
+    it.ans = it.opts[+e.target.value];
+    rimettiConsegna();
+    disegnaNumeri();
+  };
+  $('opts').onclick = e => {
+    const lab = e.target.closest('label');
+    if (!st.timed && lab && e.detail > 0) valuta(lab.querySelector('input'));   // mouse o tocco, sul pallino o sul testo
+  };
+
+  // "risposta - perché è sbagliata", se c'è la spiegazione
+  function motivo(x) {
+    const p = perche(x);
+    return p ? `<p><b>${x.ans}</b> - ${p}</p>` : '';
+  }
+
+  // La riga sotto la domanda, in allenamento: se hai sbagliato ma puoi riprovare, solo il perché di quella risposta;
+  // a domanda chiusa, esatta o sbagliata con la risposta giusta e la spiegazione
   function disegnaAiuto() {
     const it = st.items[st.cur], q = it.q;
-    if (!it.visto) { $('aiuto').innerHTML = ''; return; }
+    const ko = '<span class="ko">Sbagliata.</span>';
+    if (!it.visto) {
+      $('aiuto').innerHTML = it.provate.length ? `<p>${ko} Riprova, oppure premi "Mostra soluzione".</p>` + motivo(it) : '';
+      return;
+    }
     $('aiuto').innerHTML =
-      (esatta(it) ? '<p><span class="ok">Esatta!</span></p>'
-          : `<p><span class="ko">Sbagliata.</span> La risposta esatta è: <b>${q.esatta}</b></p>` +
-            (perche(it) ? `<p><b>${it.ans}</b> - ${perche(it)}</p>` : '')) +
+      (it.ans == null ? `<p>La risposta esatta è: <b>${q.esatta}</b></p>`
+        : esatta(it) ? '<p><span class="ok">Esatta!</span></p>'
+        : `<p>${ko} La risposta esatta è: <b>${q.esatta}</b></p>` + motivo(it)) +
       `<blockquote><p>${q.spiegazione}</p></blockquote>`;
   }
 
   $('prev').onclick = () => { st.cur--; disegnaDomanda(); };
-  $('next').onclick = () => {
-    if (st.cur < st.items.length - 1) { st.cur++; disegnaDomanda(); } else $('submit').focus();
-  };
-  $('clear').onclick = () => { st.items[st.cur].ans = null; disegnaDomanda(); };
+  $('next').onclick = () => { st.cur++; disegnaDomanda(); };
+  $('clear').onclick = () => { const it = st.items[st.cur]; it.ans = null; it.provate = []; disegnaDomanda(); };
+  $('solve').onclick = () => chiudi(st.items[st.cur]);
   $('submit').onclick = () => {
     const vuote = st.items.filter(x => x.ans == null).length;
     // Se mancano risposte chiede conferma: al secondo clic consegna
@@ -230,11 +261,13 @@
     st.done = true;
     const N = st.items.length;
     const esatte = st.items.filter(esatta);
+    // In allenamento si può riprovare: il punteggio conta l'ultima risposta, e qui si vede quante erano giuste al primo colpo
+    const primoTentativo = st.timed ? '' : riga('Giuste al primo tentativo', `${esatte.filter(x => !x.errori).length} su ${N}`);
 
     if (st.arg) {
       const vuote = st.items.filter(x => x.ans == null).length;
       const pc = Math.round(esatte.length / N * 100);
-      $('score').innerHTML = riga('Risposte esatte', `${esatte.length} su ${N}`) + riga('Percentuale', pc + '%') + riga('Senza risposta', vuote);
+      $('score').innerHTML = riga('Risposte esatte', `${esatte.length} su ${N}`) + riga('Percentuale', pc + '%') + riga('Senza risposta', vuote) + primoTentativo;
       $('verdict').textContent = giudizio(pc);
       $('verdict').className = pc >= SOGLIA_ARG ? 'ok' : 'ko';
       $('tip').textContent = 'Rileggi le spiegazioni qui sotto, poi rifai l\'esercizio: le domande cambiano ordine ogni volta.';
@@ -242,7 +275,7 @@
       const m = esatte.filter(x => morf(x.q)).length, s = esatte.length - m;
       const nm = st.items.filter(x => morf(x.q)).length, ns = N - nm;
       const pts = massimo(esatte.map(x => x.q)), max = massimo(st.items.map(x => x.q)), ok = pts >= SOGLIA;
-      $('score').innerHTML = riga('Punti', `${pts} su ${max}`) + riga('Morfologia', `${m} su ${nm}`) + riga('Sintassi', `${s} su ${ns}`);
+      $('score').innerHTML = riga('Punti', `${pts} su ${max}`) + riga('Morfologia', `${m} su ${nm}`) + riga('Sintassi', `${s} su ${ns}`) + primoTentativo;
       $('verdict').textContent = ok ? 'Soglia superata!' : 'Soglia non superata';
       $('verdict').className = ok ? 'ok' : 'ko';
       $('tip').textContent = ok
@@ -253,9 +286,10 @@
 
     $('review').innerHTML = st.items.map(x => {
       const ok = esatta(x), na = x.ans == null;
+      const tentativi = ok && x.errori ? ` (dopo ${x.errori} ${x.errori === 1 ? 'risposta sbagliata' : 'risposte sbagliate'})` : '';
       const tipo = st.arg ? NOMI[st.arg] : (morf(x.q) ? 'Morfologia' : 'Sintassi');
       return `<li>
-        <p><i>${tipo}</i> &middot; <span class="${na ? 'na' : ok ? 'ok' : 'ko'}">${na ? 'Non data' : ok ? 'Esatta' : 'Sbagliata'}</span></p>
+        <p><i>${tipo}</i> &middot; <span class="${na ? 'na' : ok ? 'ok' : 'ko'}">${na ? 'Non data' : ok ? 'Esatta' : 'Sbagliata'}</span>${tentativi}</p>
         <p class="q">${x.q.domanda}</p>
         ${!ok && !na ? `<p>La tua risposta: <span class="ko">${x.ans}</span>${perche(x) ? ' - ' + perche(x) : ''}</p>` : ''}
         <p><b>Risposta esatta:</b> ${x.q.esatta}</p>

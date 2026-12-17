@@ -34,7 +34,7 @@ css: /assets/simulofa-latino.css
   <ul class="elenco" id="sims"></ul>
 
   <h3>Esercizi per argomento:</h3>
-  <p>Un argomento alla volta, tutte le domande su quel tema in ordine casuale, senza limite di tempo e con la correzione e la spiegazione appena rispondi.</p>
+  <p>Un argomento alla volta, tutte le domande su quel tema in ordine casuale, senza limite di tempo. Ogni risposta viene corretta subito: se sbagli puoi riprovare, oppure premere «Mostra soluzione».</p>
   <ul class="elenco" id="topics"></ul>
 
   <p><a href="{{ '/progetti/' | relative_url }}">&lt;&lt; Torna ai progetti</a></p>
@@ -49,18 +49,19 @@ css: /assets/simulofa-latino.css
 
   <div class="numeri" id="grid"></div>
 
+  <p class="comandi">
+    <button type="button" id="prev">&lt;&lt; Precedente</button>
+    <button type="button" id="clear">Togli risposta</button>
+    <button type="button" id="solve">Mostra soluzione</button>
+    <button type="button" id="next">Successiva &gt;&gt;</button>
+  </p>
+
   <fieldset>
     <legend id="kind"></legend>
     <p class="q" id="qtext"></p>
     <div class="opzioni" id="opts"></div>
     <div class="aiuto" id="aiuto" aria-live="polite"></div>
   </fieldset>
-
-  <p class="comandi">
-    <button type="button" id="prev">&lt;&lt; Precedente</button>
-    <button type="button" id="clear">Togli risposta</button>
-    <button type="button" id="next">Successiva &gt;&gt;</button>
-  </p>
 </div>
 
 <div id="res" hidden>
