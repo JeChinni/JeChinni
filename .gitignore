@@ -7,3 +7,6 @@ _site/
 # Gemme Ruby installate localmente
 vendor/
 .bundle/
+
+# Impostazioni di VS Code (solo sul mio computer)
+.vscode/

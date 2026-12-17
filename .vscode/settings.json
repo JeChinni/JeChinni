@@ -1,5 +1,0 @@
-{
-  // Live Server mostra il sito già costruito da Jekyll, non i file .md
-  "liveServer.settings.root": "/_site",
-  "liveServer.settings.wait": 500
-}
