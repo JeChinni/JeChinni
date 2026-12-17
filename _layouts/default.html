@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.layout == "home" %}{{ page.title }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip_html | escape }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{%- if page.css %}
+  <link rel="stylesheet" href="{{ page.css | relative_url }}">
+{%- endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Vai al contenuto</a>
+
+  <div class="head">
+{%- if page.layout == "home" %}
+    <img src="{{ '/assets/logo.svg' | relative_url }}" alt="{{ site.title }}" width="80" height="80">
+{%- else %}
+    <a href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo.svg' | relative_url }}" alt="{{ site.title }}" width="80" height="80"></a>
+{%- endif %}
+    <h1>{{ page.intestazione | default: page.title }}</h1>
+  </div>
+
+  {%- include menu.html %}
+
+  <hr>
+
+  <main id="main">
+{{ content }}
+  </main>
+
+  <hr>
+
+  <div class="foot">
+    <h3>{{ site.title }}{% if site.slogan and site.slogan != "" %} - <em>{{ site.slogan }}<sup class="tm">TM</sup>!</em>{% endif %}</h3>
+    <p class="legal">Ultimo aggiornamento {% include data.html data=site.time %}.</p>
+  </div>
+</body>
+</html>

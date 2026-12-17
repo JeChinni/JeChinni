@@ -1,0 +1,9 @@
+# File generati da Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Gemme Ruby installate localmente
+vendor/
+.bundle/

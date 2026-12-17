@@ -1,0 +1,2333 @@
+# Le simulazioni del test OFA di latino, nell'ordine in cui compaiono sul sito.
+# La prima viene dal PDF della simulazione ufficiale del test di accesso di Lettere (solo la parte di latino).
+# "id" è il nome interno della simulazione: serve a riconoscerla. Il simulatore non salva niente nel browser.
+# Puoi cambiare "nome" quando vuoi, ma NON cambiare "id" (e usane uno nuovo per ogni simulazione nuova).
+# Il testo può contenere HTML (<i> per il corsivo): per scrivere i simboli < e & usa &lt; e &amp;.
+# Ogni simulazione ha 15 domande: prima le 10 di morfologia (10 punti l'una),
+# poi le 5 di sintassi (1 punto l'una).
+#
+# Ogni domanda è scritta così (gli spazi all'inizio delle righe contano):
+#
+#   - tipo: morfologia                 (oppure: sintassi)
+#     argomento: declinazioni          (una delle sigle scritte in argomenti.yml)
+#     domanda: "Il testo della domanda"
+#     esatta: "la risposta giusta"
+#     sbagliate:
+#       - "risposta sbagliata 1"
+#       - "risposta sbagliata 2"
+#       - "risposta sbagliata 3"
+#     spiegazione: "Perché la risposta giusta è quella."
+#
+# Le risposte vengono mescolate da sole ogni volta. Per il corsivo scrivi <i>parola</i>.
+# Metti sempre il testo tra virgolette "...". Se nel testo servono le virgolette doppie,
+# scrivi \" oppure usa le virgolette tonde « » o “ ”.
+
+- nome: "Simulazione del test di accesso"
+  id: "test-accesso"
+  descrizione: "Le 15 domande di latino della simulazione del test di Lettere (L-10), con le soluzioni ufficiali"
+  domande:
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "Data la forma “ores”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“ores” è II persona singolare del congiuntivo presente attivo di “oro”"
+      sbagliate:
+        - "“ores” è II persona singolare dell’indicativo presente attivo di “oro”"
+        - "“ores” è II persona singolare dell’indicativo futuro I attivo di “oro”"
+        - "“ores” è II persona singolare dell’indicativo perfetto attivo di “oro”"
+      spiegazione: "<i>Oro</i> è della 1ª coniugazione: l'indicativo presente è <i>oras</i>, mentre il congiuntivo presente cambia la <i>-a-</i> in <i>-e-</i>: <i>orem, ores, oret</i>. Il futuro è <i>orabis</i>, il perfetto <i>oravisti</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Data la forma “profuerant”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“profuerant” è III persona plurale dell’indicativo piuccheperfetto di “prosum”"
+      sbagliate:
+        - "“profuerant” è III persona plurale dell’indicativo imperfetto di “prosum”"
+        - "“profuerant” è III persona plurale dell’indicativo imperfetto di “profuo”"
+        - "“profuerant” è III persona plurale dell’indicativo perfetto di “prosum”"
+      spiegazione: "<i>Prosum</i> «giovare» si coniuga come <i>sum</i>: tema del perfetto <i>profu-</i> + <i>-erant</i> = indicativo piuccheperfetto. L'imperfetto è <i>proderant</i>, il perfetto <i>profuerunt</i>. Il verbo «profuo» non esiste."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "Data la forma “doceri”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“doceri” è infinito presente passivo di “doceo”"
+      sbagliate:
+        - "“doceri” è II persona singolare dell’indicativo presente passivo di “doceo”"
+        - "“doceri” è infinito perfetto passivo di “doceo”"
+        - "“doceri” è I persona singolare del congiuntivo presente passivo di “doceo”"
+      spiegazione: "Nella 2ª coniugazione l'infinito presente passivo esce in <i>-eri</i>: <i>doceri</i> «essere insegnato». L'infinito perfetto passivo è <i>doctum esse</i>; la 2ª singolare dell'indicativo presente passivo è <i>doceris</i>, la 1ª singolare del congiuntivo presente passivo <i>docear</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "Data la forma “scripserim”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“scripserim” è I persona singolare del congiuntivo perfetto attivo di “scribo”"
+      sbagliate:
+        - "“scripserim” è I persona singolare dell’indicativo futuro II attivo di “scribo”"
+        - "“scripserim” è I persona singolare dell’indicativo futuro I passivo di “scribo”"
+        - "“scripserim” è I persona singolare del congiuntivo presente attivo di “scribo”"
+      spiegazione: "Tema del perfetto <i>scrips-</i> + <i>-erim</i> = congiuntivo perfetto. Il futuro II (futuro anteriore) coincide con il congiuntivo perfetto in tutte le persone tranne la 1ª singolare, che è <i>scripsero</i>. Il congiuntivo presente è <i>scribam</i>, il futuro I passivo <i>scribar</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "Data la forma “auditus sum”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“auditus sum” è I persona singolare maschile dell’indicativo perfetto passivo di “audio”"
+      sbagliate:
+        - "“auditus sum” è I persona singolare maschile del congiuntivo presente passivo di “audio”"
+        - "“auditus sum” è I persona singolare maschile dell’indicativo presente passivo di “audio”"
+        - "“auditus sum” è I persona singolare dell’indicativo perfetto di “audeo”"
+      spiegazione: "Participio perfetto + presente di <i>sum</i> = indicativo perfetto passivo: «sono stato ascoltato». Il presente passivo è <i>audior</i>, il congiuntivo presente passivo <i>audiar</i>. <i>Audeo</i> «osare» ha il perfetto <i>ausus sum</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Data la forma “sermone”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“sermone” è ablativo singolare"
+      sbagliate:
+        - "“sermone” è vocativo singolare"
+        - "“sermone” è nominativo/accusativo/vocativo singolare"
+        - "“sermone” è un avverbio in -e"
+      spiegazione: "<i>Sermo, sermonis</i> (m., 3ª declinazione): il nominativo e il vocativo singolare sono <i>sermo</i>, l'accusativo <i>sermonem</i>. La desinenza <i>-e</i> sul tema <i>sermon-</i> è quella dell'ablativo singolare."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Data la forma “artes”, il suo nominativo singolare è:"
+      esatta: "“ars”"
+      sbagliate:
+        - "“artis”"
+        - "“artes”"
+        - "“artus”"
+      spiegazione: "<i>Artes</i> è nominativo/accusativo plurale di <i>ars, artis</i> (f., 3ª declinazione). <i>Artis</i> è il genitivo singolare; <i>artus, -us</i> «arto» è un'altra parola, di 4ª declinazione."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Dato l’aggettivo a due uscite “civilis, civile”, il suo accusativo plurale neutro è:"
+      esatta: "“civilia”"
+      sbagliate:
+        - "“civiles”"
+        - "“civila”"
+        - "“civilium”"
+      spiegazione: "Gli aggettivi della 2ª classe hanno il tema in <i>-i</i>: il neutro plurale di nominativo e accusativo esce in <i>-ia</i>. <i>Civiles</i> è maschile/femminile, <i>civilium</i> il genitivo plurale."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Dato il sintagma “sedulo agricola”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“agricola” è ablativo singolare"
+      sbagliate:
+        - "“agricola” è dativo/ablativo plurale"
+        - "“agricola” è nominativo singolare"
+        - "“agricola” è dativo singolare"
+      spiegazione: "<i>Agricola</i> è un nome maschile della 1ª declinazione, quindi l'aggettivo concorda al maschile. Qui <i>sedulo</i> va letto come aggettivo concordato con <i>agricola</i> (come avverbio significherebbe «con impegno»): in questo caso può essere solo dativo o ablativo singolare. Il dativo di <i>agricola</i> però è <i>agricolae</i>: l'unico caso comune alle due parole è l'ablativo singolare (<i>agricolā</i>)."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Data la forma “laudi”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“laudi” è dativo singolare"
+      sbagliate:
+        - "“laudi” è nominativo plurale"
+        - "“laudi” è ablativo singolare"
+        - "“laudi” è genitivo singolare"
+      spiegazione: "<i>Laus, laudis</i> (f., 3ª declinazione): dativo singolare <i>laudi</i>. Il nominativo plurale è <i>laudes</i>, l'ablativo singolare <i>laude</i>, il genitivo singolare <i>laudis</i>."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase “Caesar cunctas copias Gallorum vicit, quae contra Romanos bellum gesserant”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“quae” è un pronome relativo riferito a “copias”"
+      sbagliate:
+        - "“quae” è un pronome relativo riferito a “Gallorum”"
+        - "“quae” introduce una proposizione causale"
+        - "“quae” è un pronome relativo riferito a “Caesar”"
+      spiegazione: "<i>Quae</i> è nominativo femminile plurale, soggetto di <i>gesserant</i>: concorda con <i>copias</i> (f. plur.), non con <i>Gallorum</i> (m.) né con <i>Caesar</i> (sing.). «Cesare vinse tutte le truppe dei Galli che avevano fatto guerra contro i Romani»."
+
+    - tipo: sintassi
+      argomento: pronomi
+      domanda: "Data la frase “Hanno, princeps Carthaginiensium, ad occupandam dominationem opes suas intendit”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“suas” è un aggettivo possessivo concordato con “opes” e riferito a “Hanno”"
+      sbagliate:
+        - "“suas” è un aggettivo possessivo concordato con “opes” e riferito a “dominationem”"
+        - "“suas” è un aggettivo possessivo concordato con “opes” e riferito a “Carthaginiensium”"
+        - "“suas” è un pronome riflessivo"
+      spiegazione: "<i>Suus</i> è l'aggettivo possessivo riflessivo: si riferisce al soggetto della frase, qui <i>Hanno</i>, e concorda in genere, numero e caso con la cosa posseduta (<i>opes</i>, accusativo femminile plurale). Non è un pronome: accompagna un nome e concorda con esso. «Annone, capo dei Cartaginesi, rivolse le sue risorse a impadronirsi del potere»."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase “Caesar Rhenum transivit ut Germanos …”, la forma corretta da inserire è:"
+      esatta: "“terreret”"
+      sbagliate:
+        - "“terreat”"
+        - "“terreantur”"
+        - "“terrebat”"
+      spiegazione: "Proposizione finale: <i>ut</i> + congiuntivo. Il verbo reggente <i>transivit</i> è un tempo storico, quindi per la consecutio temporum serve il congiuntivo imperfetto: «attraversò il Reno per spaventare i Germani». <i>Terreat</i> andrebbe dopo un tempo principale, <i>terrebat</i> è indicativo, <i>terreantur</i> è passivo e non può avere <i>Germanos</i> come oggetto."
+
+    - tipo: sintassi
+      argomento: pronomi
+      domanda: "Data la frase “Galli saepe agros vastabant, agricolas necabant et … filios rapiebant”, la forma corretta da inserire è:"
+      esatta: "“eorum”"
+      sbagliate:
+        - "“earum”"
+        - "“suos”"
+        - "“eius”"
+      spiegazione: "Il senso è «e rapivano i loro figli», cioè i figli degli agricoltori (<i>agricolas</i>), non del soggetto (<i>Galli</i>): quando il possessore non è il soggetto non si usa il riflessivo <i>suus</i>, ma il genitivo di <i>is</i>. Gli agricoltori sono maschi e più di uno, quindi <i>eorum</i> «i loro figli». <i>Eius</i> è singolare, <i>earum</i> femminile."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase “Liberalis erat imperator, quod militibus multa praemia donabat”, una sola traduzione è corretta:"
+      esatta: "“Il generale era generoso, poiché donava molti premi ai soldati”"
+      sbagliate:
+        - "“Il generale, che donava molti premi ai soldati, era generoso”"
+        - "“Era generoso che il generale donasse molti premi ai soldati”"
+        - "“Liberale, che donava molti premi ai soldati, era imperatore”"
+      spiegazione: "<i>Quod</i> + indicativo introduce una causale oggettiva («poiché»), non una relativa: se <i>quod</i> fosse un pronome relativo dovrebbe concordare con un antecedente neutro singolare, che nella frase non c'è. <i>Liberalis</i> è l'aggettivo «generoso», parte nominale del predicato di <i>imperator</i>; <i>militibus</i> è il dativo di termine."
+
+- nome: "Simulazione EOL 1"
+  id: "eol-1"
+  descrizione: "Domande nel formato del test reale"
+  domande:
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "Data la forma “monuerant”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“monuerant” è III persona plurale dell'indicativo piuccheperfetto attivo di “moneo”"
+      sbagliate:
+        - "“monuerant” è III persona plurale dell'indicativo perfetto attivo di “moneo”"
+        - "“monuerant” è III persona plurale del congiuntivo piuccheperfetto attivo di “moneo”"
+        - "“monuerant” è III persona plurale del futuro anteriore attivo di “moneo”"
+      spiegazione: "Tema del perfetto <i>monu-</i> + <i>-erant</i> = indicativo piuccheperfetto. Perfetto <i>monuerunt</i>, congiuntivo piuccheperfetto <i>monuissent</i>, futuro anteriore <i>monuerint</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "Data la forma “capiamur”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“capiamur” è I persona plurale del congiuntivo presente passivo di “capio”"
+      sbagliate:
+        - "“capiamur” è I persona plurale dell'indicativo presente passivo di “capio”"
+        - "“capiamur” è I persona plurale dell'indicativo futuro passivo di “capio”"
+        - "“capiamur” è I persona plurale del congiuntivo imperfetto passivo di “capio”"
+      spiegazione: "Congiuntivo presente dei verbi in <i>-io</i>: <i>capiam, capias…</i> → passivo <i>capiamur</i>. Indicativo presente <i>capimur</i>, futuro <i>capiemur</i>, congiuntivo imperfetto <i>caperemur</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Data la forma “prodestis”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“prodestis” è II persona plurale dell'indicativo presente di “prosum”"
+      sbagliate:
+        - "“prodestis” è II persona plurale dell'indicativo futuro di “prosum”"
+        - "“prodestis” è II persona plurale dell'indicativo presente di “prodo”"
+        - "“prodestis” è II persona plurale del congiuntivo presente di “prosum”"
+      spiegazione: "<i>Prosum</i> «giovare» inserisce una <i>-d-</i> davanti alle forme di <i>sum</i> che iniziano per vocale: <i>prodes, prodest, prodestis</i>. Il futuro è <i>proderitis</i>, il congiuntivo <i>prositis</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Quale delle seguenti forme verbali è un congiuntivo?"
+      esatta: "“nolim”"
+      sbagliate:
+        - "“voluit”"
+        - "“malebas”"
+        - "“vultis”"
+      spiegazione: "<i>Nolim</i> è congiuntivo presente di <i>nolo</i>. <i>Voluit</i> è indicativo perfetto, <i>malebas</i> indicativo imperfetto, <i>vultis</i> indicativo presente. Attenzione a forme come <i>volet</i>: è futuro di <i>volo, vis</i> «volere», ma anche congiuntivo presente di <i>volo, volas</i> «volare»."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Dato l'aggettivo “acer, acris, acre”, una sola delle seguenti affermazioni è vera:"
+      esatta: "Il suo genitivo plurale è “acrium”"
+      sbagliate:
+        - "Il suo genitivo plurale è “acrorum”"
+        - "Il suo ablativo singolare è “acre”"
+        - "Il suo nominativo singolare femminile è “acer”"
+      spiegazione: "<i>Acer</i> ha tema in <i>-i</i>, come gli aggettivi regolari della 2ª classe: genitivo plurale in <i>-ium</i> (<i>acrium</i>) e ablativo singolare in <i>-i</i> (<i>acri</i>). Il femminile è <i>acris</i>."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Quale di queste concordanze è corretta:"
+      esatta: "felici animo"
+      sbagliate:
+        - "acris vir"
+        - "fortem militi"
+        - "brevis tempus"
+      spiegazione: "<i>Felici animo</i> è dativo o ablativo singolare (aggettivo in <i>-i</i>). Le altre sono sbagliate: <i>acer vir</i>, <i>forti militi</i>, <i>breve tempus</i> (<i>tempus</i> è neutro)."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Dato l'aggettivo “utilis, -e”, il suo superlativo al nominativo maschile singolare è:"
+      esatta: "“utilissimus”"
+      sbagliate:
+        - "“utillimus”"
+        - "“utilimus”"
+        - "“utilior”"
+      spiegazione: "Solo sei aggettivi in <i>-lis</i> fanno <i>-llimus</i> (<i>facilis, difficilis, similis, dissimilis, gracilis, humilis</i>); <i>utilis</i> segue la regola normale. <i>Utilior</i> è il comparativo."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Data la forma “manibus”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“manibus” è dativo o ablativo plurale di “manus”"
+      sbagliate:
+        - "“manibus” è genitivo plurale di “manus”"
+        - "“manibus” è nominativo plurale di “manus”"
+        - "“manibus” è ablativo singolare di “manus”"
+      spiegazione: "4ª declinazione: dativo e ablativo plurale in <i>-ibus</i>. Il genitivo plurale è <i>manuum</i>, il nominativo plurale <i>manus</i>, l'ablativo singolare <i>manu</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Dato il sintagma “magnus agricola”, il suo dativo singolare è:"
+      esatta: "“magno agricolae”"
+      sbagliate:
+        - "“magnae agricolae”"
+        - "“magno agricolo”"
+        - "“magni agricolae”"
+      spiegazione: "<i>Agricola</i> è maschile di 1ª declinazione: l'aggettivo concorda nel genere (maschile, 2ª declinazione) ma non nella desinenza."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Data la forma “ipsius”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“ipsius” è genitivo singolare di “ipse, ipsa, ipsum”, uguale per i tre generi"
+      sbagliate:
+        - "“ipsius” è dativo singolare di “ipse”"
+        - "“ipsius” è nominativo plurale di “ipse”"
+        - "“ipsius” è genitivo singolare del solo femminile"
+      spiegazione: "Come <i>illius, istius, eius</i>, il genitivo in <i>-ius</i> vale per tutti i generi. Il dativo è <i>ipsi</i>."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase “Caesar milites, qui fortiter pugnaverant, laudavit”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“qui” è pronome relativo riferito a “milites”"
+      sbagliate:
+        - "“qui” è pronome relativo riferito a “Caesar”"
+        - "“qui” introduce una proposizione causale"
+        - "“qui” è pronome interrogativo"
+      spiegazione: "<i>Qui</i> è nominativo plurale maschile: concorda con <i>milites</i> ed è soggetto di <i>pugnaverant</i>."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "Data la frase: “Hannibal Alpes … transiit”, la forma corretta da inserire è:"
+      esatta: "magno labore"
+      sbagliate:
+        - "magnum laborem"
+        - "magni laboris"
+        - "magno labori"
+      spiegazione: "Complemento di modo: ablativo semplice con l'aggettivo («con grande fatica»)."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase: “Milites, … dux advenisset, arma ceperunt”, la forma corretta da inserire è:"
+      esatta: "cum"
+      sbagliate:
+        - "postquam"
+        - "dum"
+        - "ubi"
+      spiegazione: "Il congiuntivo piuccheperfetto richiede il <i>cum</i> narrativo. <i>Postquam</i> e <i>ubi</i> vogliono di regola l'indicativo."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "Data la frase “Video puerum currentem”, una sola delle seguenti affermazioni è corretta:"
+      esatta: "“currentem” è un participio presente concordato con “puerum”"
+      sbagliate:
+        - "“currentem” è un gerundio"
+        - "“currentem” fa parte di un ablativo assoluto"
+        - "“currentem” concorda con il soggetto sottinteso"
+      spiegazione: "Participio presente in accusativo, concordato con l'oggetto <i>puerum</i>: con i verbi di percezione ha valore predicativo («vedo il ragazzo che corre», «vedo il ragazzo correre»)."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase: “Romani legatos miserunt ut auxilium …”, la forma corretta da inserire è:"
+      esatta: "rogarent"
+      sbagliate:
+        - "rogant"
+        - "rogent"
+        - "rogavissent"
+      spiegazione: "Finale con <i>ut</i> + congiuntivo; dipendendo da un tempo storico (<i>miserunt</i>) vuole il congiuntivo imperfetto."
+
+- nome: "Simulazione EOL 2"
+  id: "eol-2"
+  descrizione: "Domande nel formato del test reale"
+  domande:
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "Data la forma “legeres”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“legeres” è II persona singolare del congiuntivo imperfetto attivo di “lego”"
+      sbagliate:
+        - "“legeres” è II persona singolare dell'indicativo futuro attivo di “lego”"
+        - "“legeres” è II persona singolare del congiuntivo presente attivo di “lego”"
+        - "“legeres” è II persona singolare del congiuntivo piuccheperfetto attivo di “lego”"
+      spiegazione: "Congiuntivo imperfetto = infinito presente + desinenze: <i>legere-s</i>. Futuro <i>leges</i>, congiuntivo presente <i>legas</i>, piuccheperfetto <i>legisses</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "Data la forma “audiebantur”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“audiebantur” è III persona plurale dell'indicativo imperfetto passivo di “audio”"
+      sbagliate:
+        - "“audiebantur” è III persona plurale dell'indicativo futuro passivo di “audio”"
+        - "“audiebantur” è III persona plurale del congiuntivo imperfetto passivo di “audio”"
+        - "“audiebantur” è III persona plurale dell'indicativo presente passivo di “audio”"
+      spiegazione: "Imperfetto della 4ª coniugazione: <i>audi-eba-ntur</i>. Futuro <i>audientur</i>, congiuntivo imperfetto <i>audirentur</i>, presente <i>audiuntur</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Data la forma “tulerunt”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“tulerunt” è III persona plurale dell'indicativo perfetto attivo di “fero”"
+      sbagliate:
+        - "“tulerunt” è III persona plurale dell'indicativo perfetto attivo di “tollo”"
+        - "“tulerunt” è III persona plurale dell'indicativo futuro attivo di “fero”"
+        - "“tulerunt” è III persona plurale del congiuntivo presente attivo di “fero”"
+      spiegazione: "<i>Fero, fers, tuli, latum, ferre</i>. Il perfetto di <i>tollo</i> è <i>sustuli</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "Quale delle seguenti forme verbali è un imperativo?"
+      esatta: "“fac”"
+      sbagliate:
+        - "“facis”"
+        - "“faciat”"
+        - "“fecit”"
+      spiegazione: "<i>Fac</i> è l'imperativo di <i>facio</i>, come <i>dic, duc, fer</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Data la forma “corpora”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“corpora” è nominativo, accusativo o vocativo plurale di “corpus”"
+      sbagliate:
+        - "“corpora” è ablativo singolare di “corpus”"
+        - "“corpora” è genitivo plurale di “corpus”"
+        - "“corpora” è nominativo singolare femminile"
+      spiegazione: "<i>Corpus</i> è neutro: al plurale nominativo, accusativo e vocativo escono in <i>-a</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Dato il sostantivo “dies, diei”, una sola delle seguenti affermazioni è vera:"
+      esatta: "Il suo genitivo plurale è “dierum”"
+      sbagliate:
+        - "Il suo dativo plurale è “dies”"
+        - "Il suo ablativo singolare è “diei”"
+        - "Il suo genitivo plurale è “dium”"
+      spiegazione: "5ª declinazione: genitivo plurale <i>dierum</i>, dativo/ablativo plurale <i>diebus</i>, ablativo singolare <i>die</i>."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Quale di queste concordanze è corretta:"
+      esatta: "puellae pulchrae"
+      sbagliate:
+        - "puer pulchra"
+        - "rosarum pulchris"
+        - "templum pulcher"
+      spiegazione: "<i>Puellae pulchrae</i> concorda (genitivo/dativo singolare o nominativo plurale femminile). Le altre: <i>puer pulcher</i>, <i>rosarum pulchrarum</i>, <i>templum pulchrum</i>."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Dato l'aggettivo “pulcher, -chra, -chrum”, il suo superlativo al nominativo maschile singolare è:"
+      esatta: "“pulcherrimus”"
+      sbagliate:
+        - "“pulchrissimus”"
+        - "“pulcherissimus”"
+        - "“pulchrimus”"
+      spiegazione: "Gli aggettivi in <i>-er</i> aggiungono <i>-rimus</i> al nominativo maschile: <i>pulcher-rimus</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Dato il sintagma “haec res”, il suo accusativo plurale è:"
+      esatta: "“has res”"
+      sbagliate:
+        - "“haec res”"
+        - "“hos res”"
+        - "“has rei”"
+      spiegazione: "<i>Res</i> è femminile: accusativo plurale <i>res</i>, con il dimostrativo femminile <i>has</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Data la forma “eorum”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“eorum” è genitivo plurale maschile o neutro di “is, ea, id”"
+      sbagliate:
+        - "“eorum” è genitivo plurale femminile di “is, ea, id”"
+        - "“eorum” è dativo plurale di “is, ea, id”"
+        - "“eorum” è genitivo singolare di “is, ea, id”"
+      spiegazione: "Il femminile è <i>earum</i>, il dativo plurale <i>eis/iis</i>, il genitivo singolare <i>eius</i>."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase “Pater dixit se aegrotare”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“se” è un riflessivo riferito a “pater”"
+      sbagliate:
+        - "“se” è complemento oggetto di “dixit”"
+        - "“aegrotare” è un infinito futuro"
+        - "“se” si riferisce a una persona diversa dal padre"
+      spiegazione: "Nell'infinitiva il riflessivo indica il soggetto della reggente: «il padre disse di essere malato»."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "Data la frase: “Discipuli a magistro …”, la forma corretta da inserire è:"
+      esatta: "laudantur"
+      sbagliate:
+        - "laudant"
+        - "laudatur"
+        - "laudamur"
+      spiegazione: "<i>A magistro</i> è complemento d'agente: serve un passivo, alla 3ª plurale come <i>discipuli</i>."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase “Tanta fuit tempestas ut naves frangerentur”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“ut” introduce una proposizione consecutiva"
+      sbagliate:
+        - "“ut” introduce una proposizione finale"
+        - "“ut” introduce una completiva volitiva"
+        - "“ut” introduce una proposizione temporale"
+      spiegazione: "L'antecedente <i>tanta</i> annuncia la conseguenza: «la tempesta fu così forte che le navi si spezzavano»."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "Quale di queste determinazioni di luogo è corretta?"
+      esatta: "Romae maneo"
+      sbagliate:
+        - "Romae eo"
+        - "Roma maneo"
+        - "Romam habito"
+      spiegazione: "Stato in luogo con un nome di città singolare della 1ª declinazione: locativo <i>Romae</i>. Il moto a luogo è <i>Romam</i> senza preposizione."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "Data la frase “Urbe capta, hostes fugerunt”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“urbe capta” è un ablativo assoluto"
+      sbagliate:
+        - "“urbe” è complemento di moto da luogo"
+        - "“capta” concorda con “hostes”"
+        - "“capta” è un participio presente"
+      spiegazione: "Nome e participio perfetto in ablativo, senza legami con la reggente: «presa la città»."
+
+- nome: "Simulazione EOL 3"
+  id: "eol-3"
+  descrizione: "Domande nel formato del test reale"
+  domande:
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Data la forma “hortabimur”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“hortabimur” è I persona plurale dell'indicativo futuro di “hortor”"
+      sbagliate:
+        - "“hortabimur” è I persona plurale dell'indicativo imperfetto di “hortor”"
+        - "“hortabimur” è I persona plurale del congiuntivo presente di “hortor”"
+        - "“hortabimur” è I persona plurale dell'indicativo presente di “hortor”"
+      spiegazione: "Deponente di 1ª coniugazione: futuro <i>horta-bi-mur</i>. Imperfetto <i>hortabamur</i>, congiuntivo <i>hortemur</i>, presente <i>hortamur</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Data la forma “fuissent”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“fuissent” è III persona plurale del congiuntivo piuccheperfetto di “sum”"
+      sbagliate:
+        - "“fuissent” è III persona plurale dell'indicativo piuccheperfetto di “sum”"
+        - "“fuissent” è III persona plurale del congiuntivo perfetto di “sum”"
+        - "“fuissent” è III persona plurale del congiuntivo imperfetto di “sum”"
+      spiegazione: "Indicativo piuccheperfetto <i>fuerant</i>, congiuntivo perfetto <i>fuerint</i>, congiuntivo imperfetto <i>essent</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Data la forma “ierant”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“ierant” è III persona plurale dell'indicativo piuccheperfetto di “eo”"
+      sbagliate:
+        - "“ierant” è III persona plurale dell'indicativo imperfetto di “eo”"
+        - "“ierant” è III persona plurale dell'indicativo perfetto di “eo”"
+        - "“ierant” è III persona plurale dell'indicativo futuro di “eo”"
+      spiegazione: "Tema del perfetto <i>i-</i> + <i>-erant</i>. Imperfetto <i>ibant</i>, perfetto <i>ierunt</i>, futuro <i>ibunt</i>."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "Quale delle seguenti forme verbali è un infinito?"
+      esatta: "“amari”"
+      sbagliate:
+        - "“amaris”"
+        - "“amarer”"
+        - "“amabimini”"
+      spiegazione: "<i>Amari</i> è l'infinito presente passivo. <i>Amaris</i> è indicativo presente passivo, <i>amarer</i> congiuntivo imperfetto passivo, <i>amabimini</i> futuro passivo."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Data la forma “maria”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“maria” è nominativo o accusativo plurale di “mare”"
+      sbagliate:
+        - "“maria” è ablativo plurale di “mare”"
+        - "“maria” è genitivo singolare di “mare”"
+        - "“maria” è ablativo singolare di “mare”"
+      spiegazione: "<i>Mare</i> è un neutro con tema in <i>-i</i>: ablativo singolare <i>mari</i>, nominativo e accusativo plurale <i>maria</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Dato il sostantivo “vis”, una sola delle seguenti affermazioni è vera:"
+      esatta: "Il suo nominativo plurale è “vires”"
+      sbagliate:
+        - "Il suo genitivo plurale è “vium”"
+        - "Il suo accusativo singolare è “virem”"
+        - "Il suo ablativo singolare è “vire”"
+      spiegazione: "<i>Vis</i>: singolare <i>vis, vim, vi</i>; plurale <i>vires, virium, viribus</i>."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Quale di queste concordanze è corretta:"
+      esatta: "omnibus civibus"
+      sbagliate:
+        - "omnium civem"
+        - "omnis civibus"
+        - "omnia cives"
+      spiegazione: "<i>Omnibus civibus</i> è dativo/ablativo plurale. Le altre mescolano casi o generi diversi."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Dato l'aggettivo “similis, -e”, il suo superlativo al nominativo maschile singolare è:"
+      esatta: "“simillimus”"
+      sbagliate:
+        - "“similissimus”"
+        - "“similimus”"
+        - "“similior”"
+      spiegazione: "<i>Similis</i> è uno dei sei aggettivi in <i>-lis</i> con superlativo in <i>-llimus</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Dato il sintagma “ille dux”, il suo genitivo singolare è:"
+      esatta: "“illius ducis”"
+      sbagliate:
+        - "“illi ducis”"
+        - "“illius duci”"
+        - "“illorum ducis”"
+      spiegazione: "<i>Ille</i> ha il genitivo singolare <i>illius</i>; <i>dux, ducis</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Data la forma “nemini”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“nemini” è dativo singolare di “nemo”"
+      sbagliate:
+        - "“nemini” è nominativo plurale di “nemo”"
+        - "“nemini” è genitivo singolare di “nemo”"
+        - "“nemini” è ablativo singolare di “nemo”"
+      spiegazione: "<i>Nemo, nullius, nemini, neminem, nullo</i>."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase “Timeo ne pater veniat”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“ne” introduce una completiva dipendente da un verbo di timore"
+      sbagliate:
+        - "“ne” introduce una finale negativa"
+        - "“ne” introduce una proposizione consecutiva"
+        - "“ne” introduce un'interrogativa indiretta"
+      spiegazione: "Con i <i>verba timendi</i>, <i>ne</i> = «che»: «temo che il padre venga»."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase: “Nescio quid …” («Non so che cosa fare»), la forma corretta da inserire è:"
+      esatta: "faciam"
+      sbagliate:
+        - "facio"
+        - "facere"
+        - "faciendum"
+      spiegazione: "Interrogativa indiretta: congiuntivo, qui presente perché dipende da un tempo principale (<i>nescio</i>)."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "Data la frase “Mihi multi libri sunt”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“mihi” è un dativo di possesso"
+      sbagliate:
+        - "“mihi” è un complemento d'agente"
+        - "“mihi” è il soggetto"
+        - "“mihi” è un ablativo"
+      spiegazione: "<i>Sum</i> + dativo della persona che possiede: «io ho molti libri»."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase: “Hostes pacem petiverunt … vincerentur”, la forma corretta da inserire è:"
+      esatta: "ne"
+      sbagliate:
+        - "ut non"
+        - "num"
+        - "quin"
+      spiegazione: "Finale negativa: <i>ne</i> + congiuntivo («per non essere vinti»). <i>Ut non</i> introduce una consecutiva negativa."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "Data la frase “Bellum gerendum est”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“gerendum est” è una perifrastica passiva"
+      sbagliate:
+        - "“gerendum est” è una perifrastica attiva"
+        - "“gerendum” è un gerundio"
+        - "“bellum” è complemento oggetto"
+      spiegazione: "Gerundivo + <i>sum</i>: «bisogna fare la guerra». <i>Bellum</i> è il soggetto, e il gerundivo concorda con esso."
+
+- nome: "Simulazione EOL 4"
+  id: "eol-4"
+  descrizione: "Domande nel formato del test reale"
+  domande:
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "Data la forma “videbitur”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“videbitur” è III persona singolare dell'indicativo futuro passivo di “video”"
+      sbagliate:
+        - "“videbitur” è III persona singolare dell'indicativo imperfetto passivo di “video”"
+        - "“videbitur” è III persona singolare del congiuntivo presente passivo di “video”"
+        - "“videbitur” è III persona singolare dell'indicativo presente passivo di “video”"
+      spiegazione: "Futuro della 2ª coniugazione: <i>vide-bi-tur</i>. Imperfetto <i>videbatur</i>, congiuntivo <i>videatur</i>, presente <i>videtur</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "Data la forma “posuissemus”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“posuissemus” è I persona plurale del congiuntivo piuccheperfetto attivo di “pono”"
+      sbagliate:
+        - "“posuissemus” è I persona plurale dell'indicativo piuccheperfetto attivo di “pono”"
+        - "“posuissemus” è I persona plurale del congiuntivo perfetto attivo di “pono”"
+        - "“posuissemus” è I persona plurale del congiuntivo imperfetto attivo di “pono”"
+      spiegazione: "<i>Pono, ponis, posui, positum, ponere</i>: <i>posu-issemus</i>. Indicativo piuccheperfetto <i>posueramus</i>, congiuntivo perfetto <i>posuerimus</i>, imperfetto <i>poneremus</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Data la forma “possint”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“possint” è III persona plurale del congiuntivo presente di “possum”"
+      sbagliate:
+        - "“possint” è III persona plurale dell'indicativo presente di “possum”"
+        - "“possint” è III persona plurale del congiuntivo imperfetto di “possum”"
+        - "“possint” è III persona plurale dell'indicativo futuro di “possum”"
+      spiegazione: "Indicativo <i>possunt</i>, congiuntivo imperfetto <i>possent</i>, futuro <i>poterunt</i>."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "Quale delle seguenti forme verbali è un participio?"
+      esatta: "“secutus”"
+      sbagliate:
+        - "“sequeris”"
+        - "“sequi”"
+        - "“sequamur”"
+      spiegazione: "<i>Secutus</i> è il participio perfetto (attivo) del deponente <i>sequor</i>. <i>Sequi</i> è l'infinito."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Data la forma “exercitui”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“exercitui” è dativo singolare di “exercitus”"
+      sbagliate:
+        - "“exercitui” è genitivo singolare di “exercitus”"
+        - "“exercitui” è nominativo plurale di “exercitus”"
+        - "“exercitui” è ablativo singolare di “exercitus”"
+      spiegazione: "4ª declinazione: dativo singolare in <i>-ui</i>. Genitivo singolare e nominativo plurale <i>exercitus</i>, ablativo <i>exercitu</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Dato il sostantivo “domus”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“domi” significa «a casa» (locativo)"
+      sbagliate:
+        - "“domum” è genitivo plurale"
+        - "“domui” è ablativo singolare"
+        - "“domus” segue solo la seconda declinazione"
+      spiegazione: "<i>Domus</i> mescola 4ª e 2ª declinazione; ha il locativo <i>domi</i>, l'accusativo di moto <i>domum</i>, l'ablativo <i>domo</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Quale di queste concordanze è corretta:"
+      esatta: "hoc tempore"
+      sbagliate:
+        - "hac tempore"
+        - "hic tempus"
+        - "huius tempore"
+      spiegazione: "<i>Tempus</i> è neutro: ablativo <i>hoc tempore</i>, nominativo <i>hoc tempus</i>."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Dato l'aggettivo “bonus, -a, -um”, il suo comparativo al nominativo maschile singolare è:"
+      esatta: "“melior”"
+      sbagliate:
+        - "“bonior”"
+        - "“optimus”"
+        - "“magis bonus”"
+      spiegazione: "Comparazione irregolare: <i>bonus, melior, optimus</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Dato il sintagma “res publica”, il suo genitivo singolare è:"
+      esatta: "“rei publicae”"
+      sbagliate:
+        - "“rei publici”"
+        - "“res publicae”"
+        - "“rerum publicarum”"
+      spiegazione: "<i>Res</i> (5ª declinazione) fa <i>rei</i>; <i>publica</i> (femminile, 1ª) fa <i>publicae</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Data la forma “cui”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“cui” è dativo singolare di “qui, quae, quod”"
+      sbagliate:
+        - "“cui” è nominativo singolare di “qui, quae, quod”"
+        - "“cui” è genitivo singolare di “qui, quae, quod”"
+        - "“cui” è ablativo plurale di “qui, quae, quod”"
+      spiegazione: "Dativo singolare <i>cui</i>, genitivo <i>cuius</i>, ablativo plurale <i>quibus</i>."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase “Puer, quem vidisti, frater meus est”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“quem” è complemento oggetto di “vidisti”"
+      sbagliate:
+        - "“quem” è soggetto di “vidisti”"
+        - "“quem” è riferito a “frater”"
+        - "“quem” introduce un'interrogativa indiretta"
+      spiegazione: "<i>Quem</i> è accusativo maschile riferito a <i>puer</i>; nella relativa fa da oggetto."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "Data la frase: “Legati … venerunt” («Gli ambasciatori vennero da Atene»), la forma corretta da inserire è:"
+      esatta: "Athenis"
+      sbagliate:
+        - "ab Athenas"
+        - "in Athenis"
+        - "Athenarum"
+      spiegazione: "Moto da luogo con un nome di città: ablativo semplice («vennero da Atene»)."
+
+    - tipo: sintassi
+      argomento: principale
+      domanda: "Data la frase “Si hoc dixisses, erravisses”, una sola delle seguenti affermazioni è vera:"
+      esatta: "È un periodo ipotetico dell'irrealtà nel passato"
+      sbagliate:
+        - "È un periodo ipotetico della possibilità"
+        - "È un periodo ipotetico della realtà"
+        - "È un periodo ipotetico dell'irrealtà nel presente"
+      spiegazione: "Congiuntivo piuccheperfetto in protasi e apodosi: «se lo avessi detto, avresti sbagliato»."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "Data la frase “Dux, militibus convocatis, orationem habuit”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“militibus convocatis” è un ablativo assoluto"
+      sbagliate:
+        - "“militibus” è un dativo di termine"
+        - "“convocatis” concorda con “dux”"
+        - "“convocatis” è un participio presente"
+      spiegazione: "Ablativo assoluto con participio perfetto: «convocati i soldati, il comandante tenne un discorso»."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Data la frase “Dicunt Romanos venturos esse”, una sola delle seguenti affermazioni è vera:"
+      esatta: "“venturos esse” è un infinito futuro"
+      sbagliate:
+        - "“venturos esse” è un infinito perfetto"
+        - "“Romanos” è un nominativo"
+        - "“venturos” concorda con il soggetto di “dicunt”"
+      spiegazione: "Infinitiva con posteriorità: participio futuro + <i>esse</i>, concordato con il soggetto in accusativo <i>Romanos</i>."
+
+- nome: "Simulazione 1"
+  id: "sim-1"
+  descrizione: "15 domande · 20 minuti"
+  domande:
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Qual è il genitivo plurale di <i>urbs, urbis</i>?"
+      esatta: "urbium"
+      sbagliate:
+        - "urbum"
+        - "urborum"
+        - "urbibus"
+      spiegazione: "<i>Urbs</i> è un monosillabo il cui tema termina con due consonanti (urb-s): questi nomi fanno il genitivo plurale in <i>-ium</i>, come <i>nox, noctium</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "<i>Laudabimini</i> è:"
+      esatta: "2ª pers. plur. indicativo futuro passivo di <i>laudo</i>"
+      sbagliate:
+        - "2ª pers. plur. indicativo imperfetto passivo di <i>laudo</i>"
+        - "2ª pers. plur. congiuntivo presente passivo di <i>laudo</i>"
+        - "1ª pers. plur. indicativo futuro passivo di <i>laudo</i>"
+      spiegazione: "Futuro della 1ª coniugazione: tema + <i>-bi-</i> + desinenza passiva <i>-mini</i>. L'imperfetto sarebbe <i>laudabamini</i>, il congiuntivo presente <i>laudemini</i>, la 1ª plurale <i>laudabimur</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Qual è l'ablativo singolare di <i>mare, maris</i>?"
+      esatta: "mari"
+      sbagliate:
+        - "maro"
+        - "maris"
+        - "marie"
+      spiegazione: "I neutri in <i>-e, -al, -ar</i> della terza declinazione hanno l'ablativo singolare in <i>-i</i> (e il nominativo plurale in <i>-ia</i>): <i>mari, maria</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Fuerant</i> è:"
+      esatta: "3ª pers. plur. indicativo piuccheperfetto di <i>sum</i>"
+      sbagliate:
+        - "3ª pers. plur. indicativo perfetto di <i>sum</i>"
+        - "3ª pers. plur. futuro anteriore di <i>sum</i>"
+        - "3ª pers. plur. congiuntivo piuccheperfetto di <i>sum</i>"
+      spiegazione: "Tema del perfetto <i>fu-</i> + <i>-erant</i>. Il perfetto è <i>fuerunt</i>, il futuro anteriore <i>fuerint</i>, il congiuntivo piuccheperfetto <i>fuissent</i>."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Il comparativo di maggioranza di <i>acer, acris, acre</i> (nominativo maschile) è:"
+      esatta: "acrior"
+      sbagliate:
+        - "acerior"
+        - "acrissimus"
+        - "acerrimus"
+      spiegazione: "Il comparativo si forma dal tema del genitivo (<i>acr-</i>) + <i>-ior</i>. <i>Acerrimus</i> è il superlativo (gli aggettivi in <i>-er</i> fanno <i>-errimus</i>)."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Quale forma di <i>hic, haec, hoc</i> è dativo/ablativo plurale?"
+      esatta: "his"
+      sbagliate:
+        - "hos"
+        - "horum"
+        - "hae"
+      spiegazione: "<i>His</i> vale per dativo e ablativo plurale di tutti e tre i generi. <i>Hos</i> è accusativo plurale maschile, <i>horum</i> genitivo plurale, <i>hae</i> nominativo plurale femminile."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "<i>Capiatur</i> è:"
+      esatta: "3ª pers. sing. congiuntivo presente passivo di <i>capio</i>"
+      sbagliate:
+        - "3ª pers. sing. indicativo futuro passivo di <i>capio</i>"
+        - "3ª pers. sing. indicativo presente passivo di <i>capio</i>"
+        - "3ª pers. sing. congiuntivo imperfetto passivo di <i>capio</i>"
+      spiegazione: "<i>Capio</i> è un verbo in <i>-io</i> della 3ª coniugazione: congiuntivo presente <i>capiam, capias, capiat</i> → passivo <i>capiatur</i>. Il futuro sarebbe <i>capietur</i>, il presente <i>capitur</i>, l'imperfetto congiuntivo <i>caperetur</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Il participio perfetto di <i>fero</i> è:"
+      esatta: "latus"
+      sbagliate:
+        - "fertus"
+        - "ferendus"
+        - "tulitus"
+      spiegazione: "Paradigma: <i>fero, fers, tuli, latum, ferre</i>. Il participio perfetto si forma dal supino: <i>latus, -a, -um</i>. <i>Ferendus</i> è il gerundivo."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "<i>Rei</i> può essere:"
+      esatta: "genitivo o dativo singolare di <i>res</i>"
+      sbagliate:
+        - "nominativo plurale di <i>res</i>"
+        - "ablativo singolare di <i>res</i>"
+        - "genitivo plurale di <i>res</i>"
+      spiegazione: "Quinta declinazione: <i>res, rei, rei, rem, re</i>. Il genitivo plurale è <i>rerum</i>, l'ablativo singolare <i>re</i>, il nominativo plurale <i>res</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Hortatus sum</i> significa:"
+      esatta: "ho esortato"
+      sbagliate:
+        - "sono stato esortato"
+        - "esorterò"
+        - "esortavo"
+      spiegazione: "<i>Hortor</i> è deponente: forma passiva, significato attivo. Il perfetto <i>hortatus sum</i> si traduce quindi in senso attivo."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "In <i>Caesare duce, milites vicerunt</i>, l'espressione <i>Caesare duce</i> è:"
+      esatta: "un ablativo assoluto nominale"
+      sbagliate:
+        - "un complemento d'agente"
+        - "un complemento di compagnia"
+        - "un dativo di possesso"
+      spiegazione: "Due nomi in ablativo senza participio (il latino classico non ha il participio presente di <i>sum</i>): «sotto la guida di Cesare, i soldati vinsero»."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "<i>Mihi est liber</i> si traduce:"
+      esatta: "Ho un libro"
+      sbagliate:
+        - "Io sono un libro"
+        - "Il libro mi ha"
+        - "Mi è stato dato un libro"
+      spiegazione: "Dativo di possesso: <i>sum</i> + dativo della persona che possiede. La cosa posseduta è il soggetto."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "Completa con la congiunzione della proposizione finale («per difendere la città»): <i>Milites venerunt ___ urbem defenderent.</i>"
+      esatta: "ut"
+      sbagliate:
+        - "ne"
+        - "cum"
+        - "quod"
+      spiegazione: "Proposizione finale positiva: <i>ut</i> + congiuntivo («per difendere la città»). <i>Ne</i> introduce la finale negativa."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Puto Marcum venire</i> si traduce:"
+      esatta: "Penso che Marco venga"
+      sbagliate:
+        - "Penso che Marco sia venuto"
+        - "Penso che Marco verrà"
+        - "Marco pensa di venire"
+      spiegazione: "Infinitiva: soggetto in accusativo (<i>Marcum</i>) + infinito. L'infinito presente indica contemporaneità. «Sia venuto» richiederebbe <i>venisse</i>, «verrà» <i>venturum esse</i>."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "<i>Carthago delenda est</i> esprime:"
+      esatta: "un dovere (perifrastica passiva)"
+      sbagliate:
+        - "un'azione imminente"
+        - "un'azione già compiuta"
+        - "un desiderio irrealizzabile"
+      spiegazione: "Gerundivo + <i>sum</i> = perifrastica passiva: «Cartagine deve essere distrutta». L'azione imminente è propria della perifrastica attiva."
+
+- nome: "Simulazione 2"
+  id: "sim-2"
+  descrizione: "15 domande · 20 minuti"
+  domande:
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Qual è il genitivo singolare di <i>corpus</i>?"
+      esatta: "corporis"
+      sbagliate:
+        - "corpi"
+        - "corpus"
+        - "corporum"
+      spiegazione: "<i>Corpus, corporis</i> (n., 3ª declinazione): il tema è <i>corpor-</i>. <i>Corporum</i> è il genitivo plurale."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "<i>Monuissem</i> è:"
+      esatta: "1ª pers. sing. congiuntivo piuccheperfetto attivo di <i>moneo</i>"
+      sbagliate:
+        - "1ª pers. sing. congiuntivo imperfetto attivo di <i>moneo</i>"
+        - "1ª pers. sing. indicativo piuccheperfetto attivo di <i>moneo</i>"
+        - "1ª pers. sing. congiuntivo perfetto attivo di <i>moneo</i>"
+      spiegazione: "Tema del perfetto <i>monu-</i> + <i>-issem</i>. Il congiuntivo imperfetto è <i>monerem</i>, l'indicativo piuccheperfetto <i>monueram</i>, il congiuntivo perfetto <i>monuerim</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Quale di questi nomi è di quarta declinazione?"
+      esatta: "manus"
+      sbagliate:
+        - "dominus"
+        - "tempus"
+        - "dies"
+      spiegazione: "<i>Manus, manus</i> (f.) è di 4ª declinazione. <i>Dominus</i> è di 2ª, <i>tempus, temporis</i> di 3ª, <i>dies, diei</i> di 5ª."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Il superlativo di <i>bonus</i> è:"
+      esatta: "optimus"
+      sbagliate:
+        - "bonissimus"
+        - "melior"
+        - "maximus"
+      spiegazione: "Comparazione irregolare: <i>bonus, melior, optimus</i>. <i>Maximus</i> è il superlativo di <i>magnus</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Ibant</i> è:"
+      esatta: "3ª pers. plur. indicativo imperfetto di <i>eo</i>"
+      sbagliate:
+        - "3ª pers. plur. indicativo futuro di <i>eo</i>"
+        - "3ª pers. plur. indicativo presente di <i>eo</i>"
+        - "3ª pers. plur. indicativo perfetto di <i>eo</i>"
+      spiegazione: "<i>Eo</i>: imperfetto <i>ibam, ibas, ibat…ibant</i>. Il futuro è <i>ibunt</i>, il presente <i>eunt</i>, il perfetto <i>ierunt</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "L'accusativo singolare maschile di <i>is, ea, id</i> è:"
+      esatta: "eum"
+      sbagliate:
+        - "eam"
+        - "eius"
+        - "eo"
+      spiegazione: "<i>Is</i>: accusativo maschile <i>eum</i>, femminile <i>eam</i>, neutro <i>id</i>. <i>Eius</i> è genitivo, <i>eo</i> ablativo."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "<i>Audiri</i> è:"
+      esatta: "infinito presente passivo di <i>audio</i>"
+      sbagliate:
+        - "infinito presente attivo di <i>audio</i>"
+        - "imperativo presente passivo di <i>audio</i>"
+        - "infinito perfetto passivo di <i>audio</i>"
+      spiegazione: "Nella 4ª coniugazione l'infinito presente passivo esce in <i>-iri</i>. L'attivo è <i>audire</i>, il perfetto passivo <i>auditum esse</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Qual è il paradigma corretto di <i>vinco</i>?"
+      esatta: "vinco, vincis, vici, victum, vincere"
+      sbagliate:
+        - "vinco, vincis, vinxi, vinctum, vincere"
+        - "vinco, vincis, vincui, vincitum, vincere"
+        - "vinco, vincas, vici, victum, vincare"
+      spiegazione: "Perfetto <i>vici</i> (con allungamento della vocale), supino <i>victum</i>. <i>Vinxi, vinctum</i> appartengono a <i>vincio</i> «legare»."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "<i>Dierum</i> è:"
+      esatta: "genitivo plurale di <i>dies</i>"
+      sbagliate:
+        - "dativo plurale di <i>dies</i>"
+        - "genitivo singolare di <i>dies</i>"
+        - "accusativo plurale di <i>dies</i>"
+      spiegazione: "5ª declinazione: genitivo plurale in <i>-erum</i>. Il dativo plurale è <i>diebus</i>, il genitivo singolare <i>diei</i>, l'accusativo plurale <i>dies</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Volumus</i> è:"
+      esatta: "1ª pers. plur. indicativo presente di <i>volo</i>"
+      sbagliate:
+        - "1ª pers. plur. indicativo perfetto di <i>volo</i>"
+        - "1ª pers. plur. indicativo presente di <i>nolo</i>"
+        - "1ª pers. plur. congiuntivo presente di <i>volo</i>"
+      spiegazione: "<i>Volo</i>: <i>volo, vis, vult, volumus, vultis, volunt</i>. Il perfetto è <i>voluimus</i>, il congiuntivo <i>velimus</i>, il presente di <i>nolo</i> <i>nolumus</i>."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "<i>Hostibus victis, Caesar rediit</i> si traduce:"
+      esatta: "Sconfitti i nemici, Cesare tornò"
+      sbagliate:
+        - "I nemici sconfitti fecero tornare Cesare"
+        - "Cesare tornò dai nemici sconfitti"
+        - "Mentre sconfiggeva i nemici, Cesare tornò"
+      spiegazione: "Ablativo assoluto con participio perfetto: azione anteriore alla principale."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "In <i>Tantus erat timor ut omnes fugerent</i>, la proposizione introdotta da <i>ut</i> è:"
+      esatta: "consecutiva"
+      sbagliate:
+        - "finale"
+        - "temporale"
+        - "causale"
+      spiegazione: "L'antecedente <i>tantus</i> («così grande») annuncia una conseguenza: <i>ut</i> + congiuntivo consecutivo («che tutti fuggivano»)."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Cum Caesar venisset, hostes fugerunt</i> si traduce:"
+      esatta: "Essendo arrivato Cesare, i nemici fuggirono"
+      sbagliate:
+        - "Con Cesare arrivato, i nemici fuggiranno"
+        - "Quando Cesare arriverà, i nemici fuggiranno"
+        - "Benché Cesare fosse arrivato, i nemici non fuggirono"
+      spiegazione: "<i>Cum</i> narrativo + congiuntivo piuccheperfetto: azione anteriore nel passato («dopo che Cesare fu arrivato»). Il valore concessivo («benché») qui non c'è: l'arrivo di Cesare è la ragione della fuga. L'ultima risposta, oltre a cambiare il senso, aggiunge un «non» che nel latino non c'è."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "In <i>Nescio quid faciam</i>, la subordinata è:"
+      esatta: "un'interrogativa indiretta"
+      sbagliate:
+        - "una relativa"
+        - "una finale"
+        - "una consecutiva"
+      spiegazione: "Dopo <i>nescio</i>, il pronome interrogativo <i>quid</i> + congiuntivo forma un'interrogativa indiretta: «Non so che cosa fare»."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "In <i>Liber a puero legitur</i>, il complemento d'agente è:"
+      esatta: "a puero"
+      sbagliate:
+        - "liber"
+        - "legitur"
+        - "puero (dativo)"
+      spiegazione: "Con il verbo passivo, la persona che compie l'azione si esprime con <i>a/ab</i> + ablativo."
+
+- nome: "Simulazione 3"
+  id: "sim-3"
+  descrizione: "15 domande · 20 minuti"
+  domande:
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Il vocativo singolare di <i>filius</i> è:"
+      esatta: "fili"
+      sbagliate:
+        - "filio"
+        - "filius"
+        - "filii"
+      spiegazione: "I nomi propri in <i>-ius</i> e i sostantivi <i>filius</i> e <i>genius</i> fanno il vocativo in <i>-i</i> (<i>fili</i>, <i>Vergili</i>); tra gli aggettivi solo <i>meus</i> fa <i>mi</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "<i>Amaverint</i> può essere:"
+      esatta: "3ª pers. plur. congiuntivo perfetto o futuro anteriore attivo di <i>amo</i>"
+      sbagliate:
+        - "3ª pers. plur. indicativo perfetto attivo di <i>amo</i>"
+        - "3ª pers. plur. congiuntivo piuccheperfetto attivo di <i>amo</i>"
+        - "3ª pers. plur. indicativo piuccheperfetto attivo di <i>amo</i>"
+      spiegazione: "Congiuntivo perfetto e futuro anteriore coincidono in quasi tutte le forme. L'indicativo perfetto è <i>amaverunt</i>, il congiuntivo piuccheperfetto <i>amavissent</i>, l'indicativo piuccheperfetto <i>amaverant</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Il genitivo singolare di <i>iter</i> è:"
+      esatta: "itineris"
+      sbagliate:
+        - "itinis"
+        - "itri"
+        - "iteri"
+      spiegazione: "<i>Iter, itineris</i> (n.) ha un tema allargato <i>itiner-</i> in tutti i casi tranne nominativo, accusativo e vocativo singolare."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Il comparativo dell'avverbio <i>bene</i> è:"
+      esatta: "melius"
+      sbagliate:
+        - "bonius"
+        - "optime"
+        - "magis"
+      spiegazione: "<i>Bene, melius, optime</i>. Il comparativo dell'avverbio coincide con il neutro singolare del comparativo dell'aggettivo."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Ferte</i> è:"
+      esatta: "2ª pers. plur. imperativo presente di <i>fero</i>"
+      sbagliate:
+        - "2ª pers. plur. indicativo presente di <i>fero</i>"
+        - "infinito presente di <i>fero</i>"
+        - "2ª pers. sing. imperativo presente di <i>fero</i>"
+      spiegazione: "<i>Fero</i> ha forme atematiche: imperativo <i>fer, ferte</i>. L'indicativo è <i>fertis</i>, l'infinito <i>ferre</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Quale forma di <i>qui, quae, quod</i> è genitivo singolare?"
+      esatta: "cuius"
+      sbagliate:
+        - "cui"
+        - "quorum"
+        - "quem"
+      spiegazione: "<i>Cuius</i> è genitivo singolare per tutti i generi. <i>Cui</i> è dativo, <i>quorum</i> genitivo plurale, <i>quem</i> accusativo maschile."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "<i>Moniti eratis</i> è:"
+      esatta: "2ª pers. plur. indicativo piuccheperfetto passivo di <i>moneo</i>"
+      sbagliate:
+        - "2ª pers. plur. indicativo perfetto passivo di <i>moneo</i>"
+        - "2ª pers. plur. futuro anteriore passivo di <i>moneo</i>"
+        - "2ª pers. plur. congiuntivo piuccheperfetto passivo di <i>moneo</i>"
+      spiegazione: "Participio perfetto + imperfetto di <i>sum</i> = piuccheperfetto passivo. Con <i>estis</i> sarebbe il perfetto, con <i>eritis</i> il futuro anteriore, con <i>essetis</i> il congiuntivo."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Quale di questi verbi è deponente?"
+      esatta: "sequor"
+      sbagliate:
+        - "rego"
+        - "video"
+        - "mitto"
+      spiegazione: "<i>Sequor, sequeris, secutus sum, sequi</i>: forma passiva, significato attivo («seguire»)."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "L'accusativo plurale di <i>mare</i> è:"
+      esatta: "maria"
+      sbagliate:
+        - "mares"
+        - "mara"
+        - "marium"
+      spiegazione: "Neutro in <i>-e</i> della 3ª declinazione: nominativo e accusativo plurale in <i>-ia</i>."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "<i>Duobus</i> è:"
+      esatta: "dativo/ablativo plurale maschile o neutro di <i>duo</i>"
+      sbagliate:
+        - "genitivo plurale di <i>duo</i>"
+        - "nominativo plurale maschile di <i>duo</i>"
+        - "accusativo plurale femminile di <i>duo</i>"
+      spiegazione: "<i>Duo, duae, duo</i>: dativo e ablativo <i>duobus</i> (m./n.), <i>duabus</i> (f.). Il genitivo è <i>duorum</i>, l'accusativo femminile <i>duas</i>."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Dico te errare</i> si traduce:"
+      esatta: "Dico che tu sbagli"
+      sbagliate:
+        - "Ti dico di sbagliare"
+        - "Dico che io sbaglio"
+        - "Dico che tu sbagliasti"
+      spiegazione: "Infinitiva: <i>te</i> è il soggetto in accusativo, <i>errare</i> l'infinito presente (contemporaneità)."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "In <i>Is est puer quem vidi</i>, la parola <i>quem</i> introduce una proposizione:"
+      esatta: "relativa"
+      sbagliate:
+        - "interrogativa indiretta"
+        - "finale"
+        - "causale"
+      spiegazione: "<i>Quem</i> è il pronome relativo all'accusativo (complemento oggetto di <i>vidi</i>) riferito a <i>puer</i>: «È il ragazzo che ho visto»."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "In <i>Romam profectus est</i>, <i>Romam</i> esprime:"
+      esatta: "moto a luogo"
+      sbagliate:
+        - "stato in luogo"
+        - "moto da luogo"
+        - "complemento di mezzo"
+      spiegazione: "Con i nomi di città il moto a luogo è in accusativo semplice, senza preposizione."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "<i>Mihi eundum est</i> si traduce:"
+      esatta: "Devo andare"
+      sbagliate:
+        - "Sto per andare"
+        - "Sono andato"
+        - "Vado da me"
+      spiegazione: "Perifrastica passiva impersonale (verbo intransitivo, neutro + <i>est</i>) con il dativo d'agente <i>mihi</i>."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "In <i>Hostibus appropinquantibus, oppidani portas clauserunt</i>, il participio indica un'azione:"
+      esatta: "contemporanea alla principale"
+      sbagliate:
+        - "anteriore alla principale"
+        - "posteriore alla principale"
+        - "senza rapporto di tempo con la principale"
+      spiegazione: "Il participio presente nell'ablativo assoluto esprime contemporaneità: «mentre i nemici si avvicinavano»."
+
+- nome: "Simulazione 4"
+  id: "sim-4"
+  descrizione: "15 domande · 20 minuti"
+  domande:
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Il dativo plurale di <i>exercitus, -us</i> è:"
+      esatta: "exercitibus"
+      sbagliate:
+        - "exercitubus"
+        - "exercitis"
+        - "exercitorum"
+      spiegazione: "4ª declinazione: dativo e ablativo plurale in <i>-ibus</i>. Pochi nomi escono in <i>-ubus</i>: <i>tribus</i> e <i>artus</i> (<i>tribubus</i>, <i>artubus</i>), e talvolta <i>arcus, lacus, portus, specus</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "<i>Legam</i> può essere:"
+      esatta: "1ª pers. sing. indicativo futuro o congiuntivo presente attivo di <i>lego</i>"
+      sbagliate:
+        - "1ª pers. sing. indicativo presente attivo di <i>lego</i>"
+        - "1ª pers. sing. congiuntivo imperfetto attivo di <i>lego</i>"
+        - "1ª pers. sing. indicativo imperfetto attivo di <i>lego</i>"
+      spiegazione: "Nella 3ª (e 4ª) coniugazione la 1ª persona singolare del futuro e del congiuntivo presente coincidono: <i>legam</i>. Le altre persone si distinguono (<i>leges</i> / <i>legas</i>)."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Il nominativo plurale neutro di <i>omnis, omne</i> è:"
+      esatta: "omnia"
+      sbagliate:
+        - "omna"
+        - "omnes"
+        - "omnium"
+      spiegazione: "Aggettivo della 2ª classe con tema in <i>-i</i>: neutro plurale <i>omnia</i>, genitivo plurale <i>omnium</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Potuerunt</i> è:"
+      esatta: "3ª pers. plur. indicativo perfetto di <i>possum</i>"
+      sbagliate:
+        - "3ª pers. plur. indicativo presente di <i>possum</i>"
+        - "3ª pers. plur. indicativo imperfetto di <i>possum</i>"
+        - "3ª pers. plur. indicativo futuro di <i>possum</i>"
+      spiegazione: "<i>Possum, potes, potui, posse</i>: perfetto <i>potuerunt</i>. Il presente è <i>possunt</i>, l'imperfetto <i>poterant</i>, il futuro <i>poterunt</i>."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Il superlativo di <i>facilis</i> è:"
+      esatta: "facillimus"
+      sbagliate:
+        - "facilissimus"
+        - "facilior"
+        - "facilimus"
+      spiegazione: "Sei aggettivi in <i>-lis</i> (<i>facilis, difficilis, similis, dissimilis, gracilis, humilis</i>) fanno il superlativo in <i>-llimus</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Quale forma può essere ablativo singolare femminile di <i>ipse</i>?"
+      esatta: "ipsa"
+      sbagliate:
+        - "ipsam"
+        - "ipsius"
+        - "ipsi"
+      spiegazione: "<i>Ipse, ipsa, ipsum</i>: ablativo femminile <i>ipsā</i> (uguale al nominativo, ma con la <i>a</i> lunga). <i>Ipsius</i> è genitivo, <i>ipsi</i> dativo."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "<i>Laudaturum esse</i> è:"
+      esatta: "infinito futuro attivo di <i>laudo</i>"
+      sbagliate:
+        - "infinito perfetto passivo di <i>laudo</i>"
+        - "infinito presente passivo di <i>laudo</i>"
+        - "participio futuro di <i>laudo</i>"
+      spiegazione: "Participio futuro + <i>esse</i> = infinito futuro attivo. Il perfetto passivo è <i>laudatum esse</i>, il presente passivo <i>laudari</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Qual è il paradigma corretto di <i>do</i>?"
+      esatta: "do, das, dedi, datum, dare"
+      sbagliate:
+        - "do, das, davi, datum, dare"
+        - "do, dis, dedi, ditum, dere"
+        - "do, das, dedi, dedum, dare"
+      spiegazione: "<i>Do</i> ha il perfetto a raddoppiamento <i>dedi</i> e la <i>a</i> breve in quasi tutte le forme (<i>dăre, dătum</i>)."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Quale nome di seconda declinazione in <i>-us</i> è femminile?"
+      esatta: "humus"
+      sbagliate:
+        - "lupus"
+        - "servus"
+        - "annus"
+      spiegazione: "<i>Humus</i> «terra» è femminile, come i nomi di albero (<i>pirus, fagus</i>) e di molte città e isole."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Mallem</i> è:"
+      esatta: "1ª pers. sing. congiuntivo imperfetto di <i>malo</i>"
+      sbagliate:
+        - "1ª pers. sing. congiuntivo imperfetto di <i>volo</i>"
+        - "1ª pers. sing. congiuntivo imperfetto di <i>nolo</i>"
+        - "1ª pers. sing. congiuntivo presente di <i>malo</i>"
+      spiegazione: "<i>Malo</i> «preferire»: congiuntivo imperfetto <i>mallem</i>. Quello di <i>volo</i> è <i>vellem</i>, quello di <i>nolo</i> <i>nollem</i>; il congiuntivo presente di <i>malo</i> è <i>malim</i>."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "In <i>Caesar milites hortatus est ut fortiter pugnarent</i>, la proposizione con <i>ut</i> è:"
+      esatta: "una completiva volitiva"
+      sbagliate:
+        - "una consecutiva"
+        - "una temporale"
+        - "una causale"
+      spiegazione: "Dopo verbi di esortazione, comando o preghiera (<i>hortor, impero, rogo</i>), <i>ut</i> + congiuntivo è una completiva volitiva («li esortò a combattere»). Molti manuali la trattano insieme alle finali."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "<i>Rege mortuo</i> è:"
+      esatta: "un ablativo assoluto con participio di un verbo deponente"
+      sbagliate:
+        - "un complemento di causa"
+        - "un dativo di vantaggio"
+        - "un participio congiunto"
+      spiegazione: "<i>Mortuus</i> viene da <i>morior</i>, deponente: il participio perfetto ha senso attivo («morto il re»)."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Venit ut nos videret</i> si traduce:"
+      esatta: "Venne per vederci"
+      sbagliate:
+        - "Venne e ci vide"
+        - "Venne come ci vedeva"
+        - "Venne così che ci vide"
+      spiegazione: "Finale: <i>ut</i> + congiuntivo imperfetto (dipende da un tempo storico)."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Quamquam fessi erant, milites pugnaverunt</i> si traduce:"
+      esatta: "Benché fossero stanchi, i soldati combatterono"
+      sbagliate:
+        - "Poiché erano stanchi, i soldati combatterono"
+        - "Quando furono stanchi, i soldati combatterono"
+        - "Se fossero stati stanchi, i soldati avrebbero combattuto"
+      spiegazione: "<i>Quamquam</i> + indicativo introduce una concessiva."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "In <i>vir magnae virtutis</i>, l'espressione <i>magnae virtutis</i> è un complemento:"
+      esatta: "di qualità"
+      sbagliate:
+        - "di specificazione possessiva"
+        - "partitivo"
+        - "di materia"
+      spiegazione: "Genitivo di qualità: un sostantivo accompagnato da un aggettivo indica una caratteristica stabile («un uomo di grande valore»)."
+
+- nome: "Simulazione 5"
+  id: "sim-5"
+  descrizione: "15 domande · 20 minuti"
+  domande:
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Il genitivo plurale di <i>civis</i> è:"
+      esatta: "civium"
+      sbagliate:
+        - "civum"
+        - "civis"
+        - "civorum"
+      spiegazione: "<i>Civis, civis</i> è parisillabo: genitivo plurale in <i>-ium</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "<i>Amabaris</i> è:"
+      esatta: "2ª pers. sing. indicativo imperfetto passivo di <i>amo</i>"
+      sbagliate:
+        - "2ª pers. sing. indicativo futuro passivo di <i>amo</i>"
+        - "2ª pers. sing. congiuntivo imperfetto passivo di <i>amo</i>"
+        - "2ª pers. sing. indicativo presente passivo di <i>amo</i>"
+      spiegazione: "Imperfetto: <i>-ba-</i> + <i>-ris</i>. Il futuro è <i>amaberis</i>, il congiuntivo imperfetto <i>amareris</i>, il presente <i>amaris</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "<i>Senatus, senatus</i> appartiene alla:"
+      esatta: "quarta declinazione"
+      sbagliate:
+        - "seconda declinazione"
+        - "terza declinazione"
+        - "quinta declinazione"
+      spiegazione: "Genitivo in <i>-us</i> (con la <i>u</i> lunga): 4ª declinazione."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Il comparativo di maggioranza di <i>magnus</i> è:"
+      esatta: "maior"
+      sbagliate:
+        - "magnior"
+        - "maximus"
+        - "plus"
+      spiegazione: "Comparazione irregolare: <i>magnus, maior, maximus</i>. <i>Plus</i> è il comparativo di <i>multum</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Fuisse</i> è:"
+      esatta: "infinito perfetto di <i>sum</i>"
+      sbagliate:
+        - "infinito presente di <i>sum</i>"
+        - "infinito futuro di <i>sum</i>"
+        - "imperativo di <i>sum</i>"
+      spiegazione: "<i>Sum</i>: infinito presente <i>esse</i>, perfetto <i>fuisse</i>, futuro <i>futurum esse</i> o <i>fore</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "<i>Quibus</i> è:"
+      esatta: "dativo o ablativo plurale di <i>qui, quae, quod</i>"
+      sbagliate:
+        - "genitivo plurale di <i>qui, quae, quod</i>"
+        - "accusativo plurale di <i>qui, quae, quod</i>"
+        - "nominativo singolare di <i>qui, quae, quod</i>"
+      spiegazione: "<i>Quibus</i> vale per dativo e ablativo plurale di tutti i generi. Il genitivo plurale è <i>quorum, quarum</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "<i>Mittentur</i> è:"
+      esatta: "3ª pers. plur. indicativo futuro passivo di <i>mitto</i>"
+      sbagliate:
+        - "3ª pers. plur. congiuntivo presente passivo di <i>mitto</i>"
+        - "3ª pers. plur. indicativo presente passivo di <i>mitto</i>"
+        - "3ª pers. plur. congiuntivo imperfetto passivo di <i>mitto</i>"
+      spiegazione: "3ª coniugazione: futuro con vocale <i>-e-</i> (<i>mittentur</i>), congiuntivo presente con <i>-a-</i> (<i>mittantur</i>). Il presente è <i>mittuntur</i>."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "Il participio presente (nominativo) di <i>capio</i> è:"
+      esatta: "capiens"
+      sbagliate:
+        - "capens"
+        - "captus"
+        - "capturus"
+      spiegazione: "Verbo in <i>-io</i>: il participio presente conserva la <i>i</i>: <i>capiens, capientis</i>. <i>Captus</i> è il participio perfetto, <i>capturus</i> il futuro."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "<i>Nobis</i> è:"
+      esatta: "dativo o ablativo di <i>nos</i>"
+      sbagliate:
+        - "genitivo di <i>nos</i>"
+        - "accusativo di <i>nos</i>"
+        - "nominativo di <i>nos</i>"
+      spiegazione: "<i>Nos</i>: genitivo <i>nostri/nostrum</i>, dativo e ablativo <i>nobis</i>, accusativo <i>nos</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "L'imperativo presente (2ª pers. sing.) di <i>dico</i> è:"
+      esatta: "dic"
+      sbagliate:
+        - "dicis"
+        - "dicas"
+        - "dici"
+      spiegazione: "<i>Dico, duco, facio</i> fanno l'imperativo apocopato <i>dic, duc, fac</i>; a questi si aggiunge <i>fer</i>, dalla forma atematica di <i>fero</i>."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "In <i>Pueri ludendi causa venerunt</i>, l'espressione <i>ludendi causa</i> esprime:"
+      esatta: "il fine"
+      sbagliate:
+        - "la causa"
+        - "il tempo"
+        - "il mezzo"
+      spiegazione: "Genitivo del gerundio + <i>causa</i> (o <i>gratia</i>) = complemento di fine: «vennero per giocare»."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "In <i>Pueri patrem redeuntem salutaverunt</i>, <i>redeuntem</i> è:"
+      esatta: "un participio congiunto"
+      sbagliate:
+        - "un ablativo assoluto"
+        - "una perifrastica attiva"
+        - "un gerundivo"
+      spiegazione: "Il participio concorda con <i>patrem</i>, che ha un ruolo nella principale (oggetto): «I ragazzi salutarono il padre che tornava»."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Interrogavi quis venisset</i> si traduce:"
+      esatta: "Chiesi chi fosse venuto"
+      sbagliate:
+        - "Chiesi chi sarebbe venuto"
+        - "Chiesi a chi fosse venuto"
+        - "Chi chiesi venne"
+      spiegazione: "Interrogativa indiretta con congiuntivo piuccheperfetto: anteriorità rispetto a un tempo storico."
+
+    - tipo: sintassi
+      argomento: principale
+      domanda: "Il periodo <i>Si venies, gaudebo</i> è un periodo ipotetico:"
+      esatta: "della realtà"
+      sbagliate:
+        - "della possibilità"
+        - "dell'irrealtà"
+        - "misto"
+      spiegazione: "Indicativo (futuro) sia nella protasi sia nell'apodosi: periodo ipotetico della realtà («Se verrai, sarò contento»)."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "<i>Hannibal Alpes transiturus erat</i> si traduce:"
+      esatta: "Annibale stava per attraversare le Alpi"
+      sbagliate:
+        - "Le Alpi dovevano essere attraversate da Annibale"
+        - "Annibale aveva attraversato le Alpi"
+        - "Annibale attraversò le Alpi"
+      spiegazione: "Participio futuro + <i>sum</i> = perifrastica attiva: intenzione o imminenza."
+
+- nome: "Simulazione 6"
+  id: "sim-6"
+  descrizione: "15 domande · 20 minuti"
+  domande:
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "<i>Castra, castrorum</i> è un nome che al plurale assume un significato particolare. Che cosa significa?"
+      esatta: "accampamento"
+      sbagliate:
+        - "campi coltivati"
+        - "torri"
+        - "soldati"
+      spiegazione: "Al singolare <i>castrum</i> è un «posto fortificato», ma il plurale <i>castra</i> ha un significato proprio: «accampamento»."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Il nominativo plurale di <i>deus</i> può essere:"
+      esatta: "<i>di</i> (anche <i>dei</i>, <i>dii</i>)"
+      sbagliate:
+        - "<i>deus</i>"
+        - "<i>deos</i>"
+        - "<i>deorum</i>"
+      spiegazione: "<i>Deus</i> ha forme particolari al plurale: nominativo <i>di, dei, dii</i>; dativo e ablativo <i>dis, deis, diis</i>. <i>Deos</i> è accusativo, <i>deorum</i> genitivo."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "<i>Domi</i> significa:"
+      esatta: "a casa (stato in luogo)"
+      sbagliate:
+        - "verso casa"
+        - "da casa"
+        - "delle case"
+      spiegazione: "<i>Domi</i> è un antico locativo: «a casa». Il moto a luogo è <i>domum</i>, il moto da luogo <i>domo</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "L'accusativo singolare di <i>vis</i> («forza») è:"
+      esatta: "vim"
+      sbagliate:
+        - "virem"
+        - "vem"
+        - "vires"
+      spiegazione: "<i>Vis</i> è un sostantivo anomalo: singolare <i>vis, vim, vi</i>; plurale <i>vires, virium</i> «le forze»."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Il genitivo singolare di <i>Iuppiter</i> è:"
+      esatta: "Iovis"
+      sbagliate:
+        - "Iuppiteris"
+        - "Iuppitri"
+        - "Iovi"
+      spiegazione: "<i>Iuppiter, Iovis, Iovi, Iovem, Iove</i>: negli altri casi il tema è <i>Iov-</i>. <i>Iovi</i> è il dativo."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Scripsi</i> (da <i>scribo</i>) ha un perfetto:"
+      esatta: "sigmatico"
+      sbagliate:
+        - "a raddoppiamento"
+        - "apofonico"
+        - "in <i>-vi</i>"
+      spiegazione: "Perfetto sigmatico: tema + <i>-s-</i> (<i>scrib-s-i</i> → <i>scripsi</i>, con la <i>b</i> che diventa <i>p</i> davanti a <i>s</i>)."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Il perfetto di <i>cado</i> è:"
+      esatta: "cecidi"
+      sbagliate:
+        - "cadi"
+        - "casi"
+        - "cadivi"
+      spiegazione: "Perfetto a raddoppiamento: <i>cado, cadis, cecidi, casum, cadere</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Feci</i> (da <i>facio</i>) è un perfetto:"
+      esatta: "con apofonia (alternanza vocalica della radice)"
+      sbagliate:
+        - "sigmatico"
+        - "a raddoppiamento"
+        - "in <i>-ui</i>"
+      spiegazione: "La vocale della radice cambia: <i>făcio</i> → <i>fēci</i>. Allo stesso modo <i>ago → egi</i>, <i>capio → cepi</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "<i>Laudaveris</i> può essere:"
+      esatta: "2ª pers. sing. futuro anteriore o congiuntivo perfetto attivo di <i>laudo</i>"
+      sbagliate:
+        - "2ª pers. sing. indicativo piuccheperfetto attivo di <i>laudo</i>"
+        - "2ª pers. sing. congiuntivo piuccheperfetto attivo di <i>laudo</i>"
+        - "2ª pers. sing. indicativo perfetto attivo di <i>laudo</i>"
+      spiegazione: "Futuro anteriore e congiuntivo perfetto coincidono qui. Il piuccheperfetto indicativo è <i>laudaveras</i>, il congiuntivo <i>laudavisses</i>, il perfetto <i>laudavisti</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "L'imperativo futuro di <i>amo</i>, 3ª persona plurale, è:"
+      esatta: "amanto"
+      sbagliate:
+        - "amate"
+        - "amatote"
+        - "amento"
+      spiegazione: "Imperativo futuro: <i>amato</i> (2ª e 3ª sing.), <i>amatote</i> (2ª plur.), <i>amanto</i> (3ª plur.)."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "In <i>Tres annos in Gallia mansit</i>, l'espressione <i>tres annos</i> indica:"
+      esatta: "la durata (tempo continuato)"
+      sbagliate:
+        - "il tempo determinato"
+        - "l'età"
+        - "il moto per luogo"
+      spiegazione: "Il tempo continuato si esprime con l'accusativo semplice (o <i>per</i> + accusativo): «rimase in Gallia per tre anni»."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "In <i>natione Gallus</i>, la parola <i>natione</i> è un complemento:"
+      esatta: "di limitazione"
+      sbagliate:
+        - "di causa"
+        - "di mezzo"
+        - "d'agente"
+      spiegazione: "L'ablativo di limitazione indica entro quali limiti vale ciò che si dice: «gallo di nascita»."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "In <i>Nemo est doctior Platone</i>, <i>Platone</i> è:"
+      esatta: "il secondo termine di paragone in ablativo"
+      sbagliate:
+        - "un complemento d'agente"
+        - "un complemento di causa"
+        - "un ablativo assoluto"
+      spiegazione: "Con il comparativo, il secondo termine si esprime con <i>quam</i> + stesso caso del primo, oppure con l'ablativo semplice: «nessuno è più dotto di Platone»."
+
+    - tipo: sintassi
+      argomento: principale
+      domanda: "<i>Utinam pater veniat!</i> esprime:"
+      esatta: "un desiderio realizzabile (congiuntivo ottativo)"
+      sbagliate:
+        - "un comando"
+        - "un dubbio"
+        - "una possibilità nel passato"
+      spiegazione: "<i>Utinam</i> + congiuntivo presente = ottativo realizzabile («Magari venga il padre!»). Con l'imperfetto o il piuccheperfetto il desiderio è irrealizzabile."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Timeo ne hostes veniant</i> si traduce:"
+      esatta: "Temo che i nemici vengano"
+      sbagliate:
+        - "Temo che i nemici non vengano"
+        - "Temo di andare dai nemici"
+        - "Non temo che i nemici vengano"
+      spiegazione: "Con i <i>verba timendi</i>, <i>ne</i> = «che» (si teme che una cosa accada), <i>ut</i> o <i>ne non</i> = «che non»."
+
+- nome: "Simulazione 7"
+  id: "sim-7"
+  descrizione: "15 domande · 20 minuti"
+  domande:
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "<i>Vires, virium</i> (plurale di <i>vis</i>) significa:"
+      esatta: "le forze"
+      sbagliate:
+        - "gli uomini"
+        - "i veleni"
+        - "le violenze subite"
+      spiegazione: "<i>Vires</i> sono «le forze» (fisiche, militari). Da non confondere con <i>viri</i> «gli uomini» (da <i>vir</i>) e con <i>virus</i> «veleno»."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Il plurale <i>copiae, -arum</i>, in contesto militare, significa:"
+      esatta: "truppe"
+      sbagliate:
+        - "copie"
+        - "abbondanza"
+        - "amici"
+      spiegazione: "<i>Copia</i> al singolare è «abbondanza»; il plurale <i>copiae</i> in contesto militare significa «truppe»."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Quale di questi aggettivi ha una sola uscita al nominativo singolare?"
+      esatta: "felix"
+      sbagliate:
+        - "acer"
+        - "dulcis"
+        - "bonus"
+      spiegazione: "<i>Felix</i> ha la stessa forma per tutti i generi al nominativo. <i>Acer, acris, acre</i> ne ha tre, <i>dulcis, dulce</i> due, <i>bonus, -a, -um</i> è della 1ª classe."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "L'ablativo singolare di <i>felix</i> (aggettivo) è:"
+      esatta: "felici"
+      sbagliate:
+        - "felice"
+        - "felicis"
+        - "felicem"
+      spiegazione: "Gli aggettivi della 2ª classe hanno di regola l'ablativo singolare in <i>-i</i> (fanno eccezione i comparativi e pochi altri, come <i>vetus, pauper, dives</i>), mentre molti sostantivi lo hanno in <i>-e</i> (<i>milite</i>)."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "L'avverbio di grado positivo derivato da <i>fortis</i> è:"
+      esatta: "fortiter"
+      sbagliate:
+        - "forte"
+        - "fortius"
+        - "fortissime"
+      spiegazione: "Dagli aggettivi della 2ª classe gli avverbi si formano in <i>-(i)ter</i>. <i>Forte</i> significa «per caso»; <i>fortius</i> e <i>fortissime</i> sono comparativo e superlativo."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Il superlativo di <i>superus</i> è:"
+      esatta: "<i>summus</i> (o <i>supremus</i>)"
+      sbagliate:
+        - "<i>superrimus</i>"
+        - "<i>superissimus</i>"
+        - "<i>superior</i>"
+      spiegazione: "<i>Superus, superior, supremus/summus</i>. <i>Superior</i> è il comparativo."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "<i>Plures</i> è:"
+      esatta: "il comparativo plurale di <i>multus</i> («più numerosi»)"
+      sbagliate:
+        - "il superlativo di <i>multus</i>"
+        - "il comparativo di <i>magnus</i>"
+        - "il positivo di <i>multus</i>"
+      spiegazione: "<i>Multus, plus</i> (plurale <i>plures</i>), <i>plurimus</i>. Il comparativo di <i>magnus</i> è <i>maior</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Il genitivo singolare di <i>alius</i> è normalmente:"
+      esatta: "alterius"
+      sbagliate:
+        - "alii"
+        - "aliae"
+        - "aliorum"
+      spiegazione: "<i>Alius</i> prende in prestito il genitivo da <i>alter</i>: <i>alterius</i>. Il dativo è <i>alii</i>, <i>aliorum</i> è genitivo plurale."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "<i>Quidam, quaedam, quoddam</i> significa:"
+      esatta: "un certo, un tale"
+      sbagliate:
+        - "ciascuno"
+        - "nessuno"
+        - "chiunque"
+      spiegazione: "<i>Quidam</i> indica una persona o cosa determinata ma non nominata. «Ciascuno» è <i>quisque</i>, «nessuno» <i>nemo</i>."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "<i>Hortaturus</i> è:"
+      esatta: "il participio futuro di <i>hortor</i>"
+      sbagliate:
+        - "il participio presente di <i>hortor</i>"
+        - "il gerundivo di <i>hortor</i>"
+        - "il participio perfetto di <i>hortor</i>"
+      spiegazione: "I deponenti hanno tutti e tre i participi: <i>hortans</i> (presente), <i>hortatus</i> (perfetto, attivo), <i>hortaturus</i> (futuro). Il gerundivo è <i>hortandus</i>."
+
+    - tipo: sintassi
+      argomento: principale
+      domanda: "<i>Nonne vides?</i> si traduce:"
+      esatta: "Non vedi forse? (si attende una risposta affermativa)"
+      sbagliate:
+        - "Forse che vedi? (si attende una risposta negativa)"
+        - "Non vedrai"
+        - "Non guardare!"
+      spiegazione: "<i>Nonne</i> introduce una domanda che si aspetta «sì»; <i>num</i> una domanda che si aspetta «no»; <i>-ne</i> una domanda neutra."
+
+    - tipo: sintassi
+      argomento: principale
+      domanda: "<i>Eamus!</i> è un congiuntivo:"
+      esatta: "esortativo"
+      sbagliate:
+        - "dubitativo"
+        - "potenziale"
+        - "concessivo"
+      spiegazione: "Congiuntivo presente di 1ª persona plurale con valore di invito: «Andiamo!». La negazione è <i>ne</i>."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "In <i>Cicero consul creatus est</i>, la parola <i>consul</i> è:"
+      esatta: "un complemento predicativo del soggetto"
+      sbagliate:
+        - "un complemento d'agente"
+        - "un complemento oggetto"
+        - "un vocativo"
+      spiegazione: "Doppio nominativo con i verbi appellativi, elettivi ed estimativi al passivo: «Cicerone fu eletto console»."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Caesar dicitur venisse</i> si traduce:"
+      esatta: "Si dice che Cesare sia venuto"
+      sbagliate:
+        - "Cesare dice di essere venuto"
+        - "Si dice che Cesare verrà"
+        - "Cesare fu detto venire"
+      spiegazione: "Costruzione personale di <i>dicor</i> (nominativo + infinito): il soggetto latino diventa il soggetto della subordinata italiana. <i>Venisse</i> è infinito perfetto: anteriorità."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Non dubito quin verum dicas</i> si traduce:"
+      esatta: "Non dubito che tu dica il vero"
+      sbagliate:
+        - "Dubito che tu dica il vero"
+        - "Non dubito di dire il vero"
+        - "Non dubito, perché dici il vero"
+      spiegazione: "Dopo espressioni negative di dubbio, <i>quin</i> + congiuntivo introduce una completiva: «che»."
+
+- nome: "Simulazione 8"
+  id: "sim-8"
+  descrizione: "15 domande · 20 minuti"
+  domande:
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Per distinguerlo da <i>filiis</i> (maschile), il dativo/ablativo plurale di <i>filia</i> può essere:"
+      esatta: "filiabus"
+      sbagliate:
+        - "filiibus"
+        - "filiarum"
+        - "filiis"
+      spiegazione: "Alcuni nomi della 1ª declinazione (<i>filia, dea</i>) hanno il dativo/ablativo plurale in <i>-abus</i> per distinguersi dai maschili della 2ª (<i>filiis, deis</i>)."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "L'ablativo singolare di <i>domus</i> è:"
+      esatta: "domo"
+      sbagliate:
+        - "domui"
+        - "domi"
+        - "domus"
+      spiegazione: "<i>Domus</i> mescola forme di 4ª e 2ª declinazione: ablativo <i>domo</i> (raro anche <i>domu</i>), locativo <i>domi</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Quale di questi nomi di 3ª declinazione ha l'accusativo singolare in <i>-im</i>?"
+      esatta: "puppis"
+      sbagliate:
+        - "hostis"
+        - "miles"
+        - "consul"
+      spiegazione: "Alcuni temi in <i>-i</i> conservano l'accusativo in <i>-im</i> e l'ablativo in <i>-i</i>: <i>puppis, turris, sitis, vis</i>. <i>Hostis</i> fa <i>hostem</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "<i>Itinera</i> è:"
+      esatta: "nominativo o accusativo plurale di <i>iter</i>"
+      sbagliate:
+        - "genitivo singolare di <i>iter</i>"
+        - "ablativo singolare di <i>iter</i>"
+        - "dativo plurale di <i>iter</i>"
+      spiegazione: "<i>Iter</i> è neutro: il plurale di nominativo e accusativo esce in <i>-a</i>, sul tema <i>itiner-</i>."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Il comparativo di <i>parvus</i> è:"
+      esatta: "minor"
+      sbagliate:
+        - "parvior"
+        - "minimus"
+        - "paucior"
+      spiegazione: "<i>Parvus, minor (n. minus), minimus</i>. <i>Minimus</i> è il superlativo."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "<i>Sui, sibi, se</i> è il pronome:"
+      esatta: "riflessivo di 3ª persona"
+      sbagliate:
+        - "personale di 2ª persona"
+        - "dimostrativo"
+        - "relativo"
+      spiegazione: "Il riflessivo <i>sui</i> si riferisce al soggetto della frase; non ha nominativo e ha la stessa forma al singolare e al plurale."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "<i>Idem, eadem, idem</i> significa:"
+      esatta: "il medesimo, lo stesso"
+      sbagliate:
+        - "egli stesso, in persona"
+        - "codesto"
+        - "quello"
+      spiegazione: "«In persona» è <i>ipse</i>, «codesto» <i>iste</i>, «quello» <i>ille</i>. <i>Idem</i> = <i>is</i> + <i>-dem</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "Quale di questi verbi è semideponente?"
+      esatta: "<i>audeo, audes, ausus sum, audere</i>"
+      sbagliate:
+        - "<i>sequor, sequeris, secutus sum, sequi</i>"
+        - "<i>hortor, hortaris, hortatus sum, hortari</i>"
+        - "<i>amo, amas, amavi, amatum, amare</i>"
+      spiegazione: "I semideponenti sono attivi nei tempi dell'infectum e passivi (ma con senso attivo) in quelli del perfectum: <i>audeo, gaudeo, soleo, fido</i>."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "<i>Monitum iri</i> è:"
+      esatta: "infinito futuro passivo di <i>moneo</i>"
+      sbagliate:
+        - "infinito perfetto passivo di <i>moneo</i>"
+        - "supino di <i>moneo</i>"
+        - "infinito futuro attivo di <i>moneo</i>"
+      spiegazione: "Infinito futuro passivo = supino + <i>iri</i>. Il perfetto passivo è <i>monitum esse</i>, il futuro attivo <i>moniturum esse</i>."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "<i>Dictu</i> (come in <i>mirabile dictu</i>) è:"
+      esatta: "il supino in <i>-u</i> di <i>dico</i>"
+      sbagliate:
+        - "il participio perfetto di <i>dico</i>"
+        - "il gerundio di <i>dico</i>"
+        - "l'imperativo di <i>dico</i>"
+      spiegazione: "Il supino in <i>-u</i> si usa dopo aggettivi come <i>facilis, mirabilis, incredibilis</i>: «straordinario a dirsi»."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "In <i>Legatos misit qui pacem peterent</i>, la relativa ha valore:"
+      esatta: "finale"
+      sbagliate:
+        - "consecutivo"
+        - "causale"
+        - "concessivo"
+      spiegazione: "Relativa impropria con il congiuntivo, dopo un verbo di movimento o di invio: «mandò ambasciatori a chiedere la pace»."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "<i>Ad pacem petendam</i> esprime:"
+      esatta: "il fine"
+      sbagliate:
+        - "la causa"
+        - "il tempo"
+        - "il modo"
+      spiegazione: "<i>Ad</i> + accusativo del gerundivo indica lo scopo: «per chiedere la pace»."
+
+    - tipo: sintassi
+      argomento: principale
+      domanda: "<i>Si hoc dicas, erres</i> è un periodo ipotetico:"
+      esatta: "della possibilità"
+      sbagliate:
+        - "della realtà"
+        - "dell'irrealtà"
+        - "misto"
+      spiegazione: "Congiuntivo presente in protasi e apodosi: «se dicessi questo, sbaglieresti» (ipotesi possibile)."
+
+    - tipo: sintassi
+      argomento: principale
+      domanda: "<i>Si adfuisses, vicissemus</i> è un periodo ipotetico:"
+      esatta: "dell'irrealtà nel passato"
+      sbagliate:
+        - "della possibilità"
+        - "della realtà"
+        - "dell'irrealtà nel presente"
+      spiegazione: "Congiuntivo piuccheperfetto in protasi e apodosi: «se fossi stato presente, avremmo vinto». Con l'imperfetto sarebbe irrealtà nel presente."
+
+    - tipo: sintassi
+      argomento: costrutti
+      domanda: "In <i>Venerunt salutatum</i>, la forma <i>salutatum</i> è:"
+      esatta: "un supino attivo con valore finale"
+      sbagliate:
+        - "un participio perfetto"
+        - "un gerundio"
+        - "un infinito"
+      spiegazione: "Il supino in <i>-um</i> dopo verbi di movimento esprime il fine: «vennero a salutare»."
+
+- nome: "Simulazione 9"
+  id: "sim-9"
+  descrizione: "15 domande · 20 minuti"
+  domande:
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "<i>Nuptiae, -arum</i> (plurale tantum) significa:"
+      esatta: "le nozze"
+      sbagliate:
+        - "le spose"
+        - "le promesse"
+        - "le nipoti"
+      spiegazione: "È uno dei plurali tantum della 1ª declinazione, come <i>insidiae</i> «agguato» e <i>indutiae</i> «tregua»."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Il genitivo plurale di <i>navis, navis</i> è:"
+      esatta: "navium"
+      sbagliate:
+        - "navum"
+        - "navorum"
+        - "navibus"
+      spiegazione: "<i>Navis</i> è parisillabo (stesso numero di sillabe al nominativo e al genitivo): genitivo plurale in <i>-ium</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "L'accusativo plurale di <i>res</i> è:"
+      esatta: "res"
+      sbagliate:
+        - "reos"
+        - "ras"
+        - "rebus"
+      spiegazione: "5ª declinazione: nominativo, accusativo e vocativo plurale in <i>-es</i>. <i>Rebus</i> è dativo/ablativo plurale."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "Il superlativo di <i>pulcher</i> è:"
+      esatta: "pulcherrimus"
+      sbagliate:
+        - "pulcherissimus"
+        - "pulchrissimus"
+        - "pulchrior"
+      spiegazione: "Gli aggettivi in <i>-er</i> fanno il superlativo aggiungendo <i>-rimus</i> al nominativo maschile (<i>pulcher</i> → <i>pulcherrimus</i>). <i>Pulchrior</i> è il comparativo."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Il genitivo del pronome <i>ego</i> è:"
+      esatta: "mei"
+      sbagliate:
+        - "mihi"
+        - "me"
+        - "nostri"
+      spiegazione: "<i>Ego, mei, mihi, me, me</i>. <i>Nostri</i> è il genitivo di <i>nos</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "<i>Aliquis, aliquid</i> significa:"
+      esatta: "qualcuno, qualcosa"
+      sbagliate:
+        - "nessuno, niente"
+        - "ciascuno, ogni cosa"
+        - "chiunque, qualunque cosa"
+      spiegazione: "<i>Aliquis</i> indica una persona o cosa indeterminata ma esistente. «Nessuno» è <i>nemo</i>, «ciascuno» <i>quisque</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "Il genitivo usato per <i>nemo</i> è di solito:"
+      esatta: "nullius"
+      sbagliate:
+        - "nemonis"
+        - "nemii"
+        - "nemorum"
+      spiegazione: "Per il genitivo (e l'ablativo) <i>nemo</i> usa le forme di <i>nullus</i>: <i>nullius, nullo</i>. Il dativo è <i>nemini</i>."
+
+    - tipo: morfologia
+      argomento: coniugazione
+      domanda: "<i>Moneatis</i> è:"
+      esatta: "2ª pers. plur. congiuntivo presente attivo di <i>moneo</i>"
+      sbagliate:
+        - "2ª pers. plur. indicativo presente attivo di <i>moneo</i>"
+        - "2ª pers. plur. congiuntivo imperfetto attivo di <i>moneo</i>"
+        - "2ª pers. plur. indicativo futuro attivo di <i>moneo</i>"
+      spiegazione: "Nella 2ª coniugazione il congiuntivo presente ha <i>-ea-</i>: <i>moneam, moneas…moneatis</i>. L'indicativo è <i>monetis</i>, l'imperfetto <i>moneretis</i>, il futuro <i>monebitis</i>."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "<i>Audiens</i> è:"
+      esatta: "il participio presente di <i>audio</i>"
+      sbagliate:
+        - "il gerundivo di <i>audio</i>"
+        - "il participio futuro di <i>audio</i>"
+        - "l'infinito di <i>audio</i>"
+      spiegazione: "Participio presente: <i>audiens, audientis</i>. Il gerundivo è <i>audiendus</i>, il participio futuro <i>auditurus</i>."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "Il genitivo del gerundio di <i>lego</i> è:"
+      esatta: "legendi"
+      sbagliate:
+        - "legandi"
+        - "legendo"
+        - "legentis"
+      spiegazione: "Gerundio: <i>legendi</i> (gen.), <i>legendo</i> (dat./abl.), <i>ad legendum</i> (acc.). <i>Legentis</i> è il genitivo del participio presente."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "In <i>Cum Romam venisset, Caesar senatum convocavit</i>, il <i>cum</i> è:"
+      esatta: "narrativo"
+      sbagliate:
+        - "concessivo"
+        - "iterativo"
+        - "comparativo"
+      spiegazione: "<i>Cum</i> + congiuntivo piuccheperfetto con valore temporale-causale: «essendo giunto a Roma». Il <i>cum</i> iterativo vuole l'indicativo."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "In <i>Dum haec geruntur, hostes advenerunt</i>, <i>dum</i> significa:"
+      esatta: "mentre"
+      sbagliate:
+        - "finché"
+        - "purché"
+        - "benché"
+      spiegazione: "<i>Dum</i> + indicativo presente (anche in un contesto passato) = «mentre». Con l'indicativo dello stesso tempo della reggente significa «finché, per tutto il tempo che» (<i>dum vixit</i>); con il congiuntivo «finché (non)» o «purché»."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Quod aegrotaret, non venit</i>: il congiuntivo nella causale indica:"
+      esatta: "una causa riferita, soggettiva"
+      sbagliate:
+        - "una causa oggettiva, garantita da chi scrive"
+        - "un fine"
+        - "una conseguenza"
+      spiegazione: "Nelle causali con <i>quod/quia</i>, l'indicativo presenta la causa come reale; il congiuntivo come opinione o motivo addotto da altri."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Nescio quid facturus sis</i> si traduce:"
+      esatta: "Non so che cosa farai"
+      sbagliate:
+        - "Non so che cosa fai"
+        - "Non so che cosa hai fatto"
+        - "Non so che cosa dovresti fare"
+      spiegazione: "Interrogativa indiretta con posteriorità: perifrastica attiva al congiuntivo (consecutio temporum)."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "In <i>Is dignus est qui laudetur</i>, la relativa ha valore:"
+      esatta: "consecutivo"
+      sbagliate:
+        - "finale"
+        - "causale"
+        - "temporale"
+      spiegazione: "Dopo <i>dignus, indignus, aptus, idoneus</i> la relativa al congiuntivo è consecutiva: «è degno di essere lodato»."
+
+- nome: "Simulazione 10"
+  id: "sim-10"
+  descrizione: "15 domande · 20 minuti"
+  domande:
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "<i>Liberi, -orum</i> (plurale tantum) significa:"
+      esatta: "i figli"
+      sbagliate:
+        - "i libri"
+        - "le librerie"
+        - "i libretti"
+      spiegazione: "<i>Liberi</i> «i figli» non va confuso con <i>libri</i> (da <i>liber, libri</i> «libro»)."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Il genitivo singolare di <i>senex</i> è:"
+      esatta: "senis"
+      sbagliate:
+        - "senum"
+        - "senexis"
+        - "seni"
+      spiegazione: "<i>Senex, senis</i> è un sostantivo anomalo: il tema dei casi obliqui è <i>sen-</i>. <i>Seni</i> è il dativo."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "<i>Domum</i> (senza preposizione) significa:"
+      esatta: "verso casa"
+      sbagliate:
+        - "in casa"
+        - "da casa"
+        - "della casa"
+      spiegazione: "Moto a luogo: <i>domum</i> (come i nomi di città). Stato in luogo <i>domi</i>, moto da luogo <i>domo</i>."
+
+    - tipo: morfologia
+      argomento: declinazioni
+      domanda: "Quale di questi nomi è femminile?"
+      esatta: "arbor"
+      sbagliate:
+        - "flos"
+        - "dolor"
+        - "amor"
+      spiegazione: "I nomi in <i>-or, -oris</i> sono maschili (<i>dolor, amor</i>); <i>arbor, arboris</i> è un'eccezione femminile, come i nomi delle singole specie di albero. Anche <i>flos</i> è maschile."
+
+    - tipo: morfologia
+      argomento: aggettivi
+      domanda: "<i>Prior, prius</i> significa:"
+      esatta: "anteriore, primo (fra due)"
+      sbagliate:
+        - "ultimo"
+        - "superiore"
+        - "peggiore"
+      spiegazione: "È un comparativo senza positivo: <i>prior, primus</i>. «Superiore» è <i>superior</i>, «peggiore» <i>peior</i>."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "<i>Iste, ista, istud</i> indica ciò che è:"
+      esatta: "vicino a chi ascolta («codesto»)"
+      sbagliate:
+        - "vicino a chi parla («questo»)"
+        - "lontano da entrambi («quello»)"
+        - "identico («lo stesso»)"
+      spiegazione: "<i>Hic</i> = vicino a chi parla, <i>iste</i> = vicino a chi ascolta (spesso con sfumatura spregiativa), <i>ille</i> = lontano."
+
+    - tipo: morfologia
+      argomento: pronomi
+      domanda: "In <i>suum cuique</i>, <i>cuique</i> è:"
+      esatta: "dativo singolare di <i>quisque</i>"
+      sbagliate:
+        - "genitivo singolare di <i>quisque</i>"
+        - "dativo singolare di <i>qui</i>"
+        - "accusativo singolare di <i>quisque</i>"
+      spiegazione: "<i>Quisque</i> si declina come <i>quis</i> + <i>-que</i>: genitivo <i>cuiusque</i>, dativo <i>cuique</i>, accusativo <i>quemque</i>."
+
+    - tipo: morfologia
+      argomento: paradigmi
+      domanda: "<i>Ausus sum</i> (da <i>audeo</i>) significa:"
+      esatta: "ho osato"
+      sbagliate:
+        - "sono stato osato"
+        - "oserò"
+        - "avevo osato"
+      spiegazione: "<i>Audeo</i> è semideponente: il perfetto ha forma passiva ma significato attivo."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "<i>Laudandus, -a, -um</i> è:"
+      esatta: "il gerundivo di <i>laudo</i>"
+      sbagliate:
+        - "il participio presente di <i>laudo</i>"
+        - "il participio futuro di <i>laudo</i>"
+        - "il gerundio di <i>laudo</i>"
+      spiegazione: "Il gerundivo è un aggettivo verbale passivo («da lodare»). Il participio presente è <i>laudans</i>, il futuro <i>laudaturus</i>; il gerundio non ha nominativo (<i>laudandi, laudando</i>)."
+
+    - tipo: morfologia
+      argomento: forme-nominali
+      domanda: "<i>Monuisse</i> è:"
+      esatta: "infinito perfetto attivo di <i>moneo</i>"
+      sbagliate:
+        - "infinito presente attivo di <i>moneo</i>"
+        - "infinito futuro attivo di <i>moneo</i>"
+        - "infinito perfetto passivo di <i>moneo</i>"
+      spiegazione: "Tema del perfetto <i>monu-</i> + <i>-isse</i>. Presente <i>monere</i>, futuro <i>moniturum esse</i>, perfetto passivo <i>monitum esse</i>."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Videtur sapiens esse</i> si traduce:"
+      esatta: "Sembra che sia saggio"
+      sbagliate:
+        - "Vede di essere saggio"
+        - "È visto da un saggio"
+        - "Gli sembra di vedere un saggio"
+      spiegazione: "<i>Videor</i> nel senso di «sembrare» ha la costruzione personale: nominativo + infinito («egli sembra essere saggio»)."
+
+    - tipo: sintassi
+      argomento: principale
+      domanda: "<i>Longum est narrare</i> si traduce:"
+      esatta: "Sarebbe lungo raccontare"
+      sbagliate:
+        - "Fu lungo raccontare"
+        - "Racconterò a lungo"
+        - "Bisognava raccontare a lungo"
+      spiegazione: "Falso condizionale: con verbi ed espressioni di possibilità, dovere, convenienza e con locuzioni come <i>longum est, difficile est, melius est</i>, il latino usa l'indicativo dove l'italiano usa il condizionale."
+
+    - tipo: sintassi
+      argomento: principale
+      domanda: "<i>Quid faciam?</i> è un congiuntivo:"
+      esatta: "dubitativo"
+      sbagliate:
+        - "esortativo"
+        - "ottativo"
+        - "concessivo"
+      spiegazione: "Domanda che esprime incertezza su cosa fare: «Che cosa dovrei fare?». La negazione è <i>non</i>."
+
+    - tipo: sintassi
+      argomento: complementi
+      domanda: "In <i>multi militum</i>, <i>militum</i> è un genitivo:"
+      esatta: "partitivo"
+      sbagliate:
+        - "di qualità"
+        - "oggettivo"
+        - "di possesso"
+      spiegazione: "Il genitivo partitivo indica il tutto di cui si prende una parte: «molti dei soldati»."
+
+    - tipo: sintassi
+      argomento: subordinate
+      domanda: "<i>Caesar impedivit quominus hostes flumen transirent</i> si traduce:"
+      esatta: "Cesare impedì che i nemici attraversassero il fiume"
+      sbagliate:
+        - "Cesare permise ai nemici di attraversare il fiume"
+        - "Cesare attraversò il fiume per fermare i nemici"
+        - "Cesare temeva che i nemici attraversassero il fiume"
+      spiegazione: "Dopo i verbi di impedimento, <i>quominus</i> (o <i>ne</i>) + congiuntivo introduce una completiva: «impedì che…»."

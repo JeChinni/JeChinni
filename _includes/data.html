@@ -1,0 +1,4 @@
+{%- comment -%} Scrive una data in italiano, per esempio "22 novembre 2026". {%- endcomment -%}
+{%- assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," -%}
+{%- assign numero_mese = include.data | date: "%-m" | minus: 1 -%}
+{{- include.data | date: "%-d" }} {{ mesi[numero_mese] }} {{ include.data | date: "%Y" -}}

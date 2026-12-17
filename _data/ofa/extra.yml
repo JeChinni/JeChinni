@@ -1,0 +1,199 @@
+# Domande in più, che non fanno parte di nessuna simulazione.
+# Compaiono negli "esercizi per argomento" e nella simulazione casuale.
+# Il testo può contenere HTML (<i> per il corsivo): per scrivere i simboli < e & usa &lt; e &amp;.
+#
+# Ogni domanda è scritta così (gli spazi all'inizio delle righe contano):
+#
+#   - tipo: morfologia                 (oppure: sintassi)
+#     argomento: declinazioni          (una delle sigle scritte in argomenti.yml)
+#     domanda: "Il testo della domanda"
+#     esatta: "la risposta giusta"
+#     sbagliate:
+#       - "risposta sbagliata 1"
+#       - "risposta sbagliata 2"
+#       - "risposta sbagliata 3"
+#     spiegazione: "Perché la risposta giusta è quella."
+#
+# Le risposte vengono mescolate da sole ogni volta. Per il corsivo scrivi <i>parola</i>.
+# Metti sempre il testo tra virgolette "...". Se nel testo servono le virgolette doppie,
+# scrivi \" oppure usa le virgolette tonde « » o “ ”.
+
+- tipo: sintassi
+  argomento: principale
+  domanda: "<i>Dicat aliquis</i> è un congiuntivo:"
+  esatta: "potenziale"
+  sbagliate:
+    - "esortativo"
+    - "ottativo"
+    - "dubitativo"
+  spiegazione: "Il congiuntivo potenziale presenta un'azione come possibile: «qualcuno potrebbe dire». La negazione è <i>non</i>."
+
+- tipo: sintassi
+  argomento: principale
+  domanda: "<i>Ne feceris!</i> esprime:"
+  esatta: "un divieto"
+  sbagliate:
+    - "un augurio"
+    - "un dubbio"
+    - "una concessione"
+  spiegazione: "<i>Ne</i> + congiuntivo perfetto di 2ª persona è l'imperativo negativo (congiuntivo proibitivo): «Non farlo!»."
+
+- tipo: sintassi
+  argomento: principale
+  domanda: "<i>Utinam viveret!</i> esprime:"
+  esatta: "un desiderio irrealizzabile nel presente"
+  sbagliate:
+    - "un desiderio realizzabile"
+    - "un desiderio irrealizzabile nel passato"
+    - "un comando"
+  spiegazione: "<i>Utinam</i> + congiuntivo imperfetto = desiderio irrealizzabile nel presente («Magari fosse vivo!»). Nel passato si usa il piuccheperfetto (<i>vixisset</i>)."
+
+- tipo: sintassi
+  argomento: principale
+  domanda: "<i>Num hoc credis?</i> si aspetta una risposta:"
+  esatta: "negativa"
+  sbagliate:
+    - "affermativa"
+    - "neutra"
+    - "non è una domanda"
+  spiegazione: "<i>Num</i> introduce una domanda retorica che si aspetta «no»: «Forse che credi questo?»."
+
+- tipo: sintassi
+  argomento: principale
+  domanda: "<i>Sint sane divites</i> si traduce:"
+  esatta: "Siano pure ricchi"
+  sbagliate:
+    - "Che siano ricchi!"
+    - "Sarebbero ricchi"
+    - "Forse sono ricchi?"
+  spiegazione: "Congiuntivo concessivo: si ammette un fatto per ipotesi, spesso con <i>sane</i> o <i>licet</i>. La negazione è <i>ne</i>."
+
+- tipo: sintassi
+  argomento: principale
+  domanda: "<i>Si hoc diceres, errares</i> è un periodo ipotetico:"
+  esatta: "dell'irrealtà nel presente"
+  sbagliate:
+    - "della possibilità"
+    - "della realtà"
+    - "dell'irrealtà nel passato"
+  spiegazione: "Congiuntivo imperfetto in protasi e apodosi: «se dicessi questo (ma non lo dici), sbaglieresti»."
+
+- tipo: sintassi
+  argomento: complementi
+  domanda: "In <i>Romae vivo</i>, la forma <i>Romae</i> esprime:"
+  esatta: "stato in luogo (locativo)"
+  sbagliate:
+    - "moto a luogo"
+    - "specificazione"
+    - "termine"
+  spiegazione: "Con i nomi di città singolari della 1ª e 2ª declinazione lo stato in luogo si esprime con il locativo: <i>Romae</i> «a Roma», <i>Mediolani</i> «a Milano»."
+
+- tipo: sintassi
+  argomento: complementi
+  domanda: "In <i>Athenis discessit</i>, la forma <i>Athenis</i> esprime:"
+  esatta: "moto da luogo"
+  sbagliate:
+    - "stato in luogo"
+    - "moto a luogo"
+    - "moto per luogo"
+  spiegazione: "Con i nomi di città il moto da luogo è in ablativo semplice. Il verbo <i>discedo</i> («partire») chiarisce che si tratta di moto da luogo."
+
+- tipo: sintassi
+  argomento: complementi
+  domanda: "<i>Eo anno</i> esprime:"
+  esatta: "tempo determinato"
+  sbagliate:
+    - "tempo continuato"
+    - "causa"
+    - "mezzo"
+  spiegazione: "Il tempo determinato (quando?) si esprime con l'ablativo semplice: «in quell'anno»."
+
+- tipo: sintassi
+  argomento: complementi
+  domanda: "In <i>Hostes gladiis pugnant</i>, <i>gladiis</i> è un complemento:"
+  esatta: "di mezzo"
+  sbagliate:
+    - "di compagnia"
+    - "di modo"
+    - "di causa"
+  spiegazione: "Lo strumento con cui si compie un'azione (cosa) si esprime con l'ablativo semplice."
+
+- tipo: sintassi
+  argomento: complementi
+  domanda: "In <i>amor patriae</i>, <i>patriae</i> è un genitivo:"
+  esatta: "oggettivo"
+  sbagliate:
+    - "soggettivo"
+    - "partitivo"
+    - "di qualità"
+  spiegazione: "La patria è l'oggetto dell'amore («l'amore verso la patria»): genitivo oggettivo. In <i>amor matris</i> «l'amore della madre (per il figlio)» sarebbe soggettivo."
+
+- tipo: morfologia
+  argomento: forme-nominali
+  domanda: "<i>Capiendus, -a, -um</i> è:"
+  esatta: "il gerundivo di <i>capio</i>"
+  sbagliate:
+    - "il participio presente di <i>capio</i>"
+    - "il participio futuro di <i>capio</i>"
+    - "il supino di <i>capio</i>"
+  spiegazione: "Nei verbi in <i>-io</i> il gerundivo conserva la <i>i</i>: <i>capiendus</i>. Il participio futuro è <i>capturus</i>, il supino <i>captum</i>."
+
+- tipo: morfologia
+  argomento: forme-nominali
+  domanda: "Il supino attivo di <i>video</i> è:"
+  esatta: "visum"
+  sbagliate:
+    - "videtum"
+    - "vidisum"
+    - "visurus"
+  spiegazione: "Paradigma: <i>video, vides, vidi, visum, videre</i>. <i>Visurus</i> è il participio futuro."
+
+- tipo: morfologia
+  argomento: forme-nominali
+  domanda: "<i>Ad legendum</i> contiene:"
+  esatta: "l'accusativo del gerundio"
+  sbagliate:
+    - "il nominativo del gerundivo"
+    - "il supino"
+    - "l'infinito"
+  spiegazione: "Il gerundio si declina nei casi obliqui; l'accusativo si usa solo dopo preposizione, soprattutto <i>ad</i> con valore finale."
+
+- tipo: sintassi
+  argomento: subordinate
+  domanda: "<i>Cum Caesar fortis esset, tamen fugit</i> si traduce:"
+  esatta: "Benché Cesare fosse coraggioso, tuttavia fuggì"
+  sbagliate:
+    - "Poiché Cesare era coraggioso, fuggì"
+    - "Quando Cesare fu coraggioso, fuggì"
+    - "Con Cesare coraggioso, fuggì"
+  spiegazione: "<i>Cum</i> + congiuntivo con <i>tamen</i> nella principale ha valore concessivo."
+
+- tipo: sintassi
+  argomento: subordinate
+  domanda: "<i>Licet omnes fremant, dicam quod sentio</i> si traduce:"
+  esatta: "Anche se tutti protestano, dirò ciò che penso"
+  sbagliate:
+    - "Poiché tutti protestano, dirò ciò che penso"
+    - "È lecito che tutti protestino"
+    - "Se tutti protestassero, direi ciò che penso"
+  spiegazione: "<i>Licet</i> + congiuntivo introduce una concessiva («anche se, ammesso che»)."
+
+- tipo: sintassi
+  argomento: subordinate
+  domanda: "<i>Postquam Caesar venit, hostes fugerunt</i> si traduce:"
+  esatta: "Dopo che Cesare arrivò, i nemici fuggirono"
+  sbagliate:
+    - "Prima che Cesare arrivasse, i nemici fuggirono"
+    - "Mentre Cesare arrivava, i nemici fuggirono"
+    - "Benché Cesare fosse arrivato, i nemici fuggirono"
+  spiegazione: "<i>Postquam</i> si costruisce di solito con l'indicativo perfetto, anche dove l'italiano userebbe un trapassato."
+
+- tipo: sintassi
+  argomento: subordinate
+  domanda: "In <i>Ut Romam venit, consules convocavit</i>, <i>ut</i> + indicativo significa:"
+  esatta: "appena, quando"
+  sbagliate:
+    - "affinché"
+    - "così che"
+    - "benché"
+  spiegazione: "<i>Ut</i> con l'indicativo ha valore temporale («appena») o comparativo («come»); con il congiuntivo è finale o consecutivo."

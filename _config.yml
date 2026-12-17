@@ -1,0 +1,50 @@
+# Impostazioni del sito JeChinni.
+# Dopo aver cambiato questo file, se stai usando "jekyll serve", fermalo (Ctrl+C) e riavvialo.
+
+title: JeChinni
+description: "JeChinni — sito personale e blog."
+lang: it
+
+# Le due frasi con il TM
+motto: ""
+slogan: ""
+
+# Indirizzo del sito su GitHub Pages: https://jechinni.github.io/JeChinni/
+# Se un giorno userai un dominio tuo, metti baseurl: ""
+url: "https://jechinni.github.io"
+baseurl: "/JeChinni"
+
+# Il menu in alto nelle pagine interne: [ Home | Blog | ... ]
+menu:
+  - titolo: Home
+    url: /
+  - titolo: Blog
+    url: /blog/
+  - titolo: Chi sono
+    url: /chi-sono.html
+  - titolo: Progetti
+    url: /progetti/
+  - titolo: Contatti
+    url: /contatti.html
+
+# I post vanno in blog/nome-del-post.html e usano il modello "post";
+# tutte le altre pagine usano il modello "default".
+defaults:
+  - scope:
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:title.html
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+markdown: kramdown
+
+# File che non fanno parte del sito
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{%- assign ultimo = site.posts.first -%}
+<p>Esplora:</p>
+
+<nav class="menu" aria-label="Principale">
+{%- if ultimo %}
+  <p class="big"><a href="{{ ultimo.url | relative_url }}">{{ ultimo.title }}</a> <span class="new">NEW!</span></p>
+{%- endif %}
+  <p class="medium"><a href="{{ '/blog/' | relative_url }}">I miei post</a> <span class="new">HOT!</span></p>
+  <p class="big"><a href="{{ '/progetti/' | relative_url }}">Progetti</a></p>
+  <p><a href="{{ '/chi-sono.html' | relative_url }}">Chi sono</a></p>
+  <p><a href="{{ '/contatti.html' | relative_url }}">Contatti</a></p>
+</nav>
+
+{{ content }}

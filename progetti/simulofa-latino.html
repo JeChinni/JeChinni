@@ -1,0 +1,85 @@
+---
+title: SimulOFA - Latino
+description: "Simulatore del test OFA di latino per Lettere: 15 simulazioni da 15 domande, esercizi per argomento, timer e correzione spiegata."
+css: /assets/simulofa-latino.css
+---
+{%- comment -%}
+  Il simulatore del test OFA di latino.
+  Le domande NON stanno qui: sono nella cartella _data/ofa/ (simulazioni.yml, extra.yml, argomenti.yml).
+  Questa pagina contiene solo lo scheletro; il resto lo fanno assets/simulofa-latino.js e assets/simulofa-latino.css.
+{%- endcomment %}
+
+<article class="ofa" id="ofa">
+
+<div id="home">
+  <p>Un simulatore per allenarsi al test di latino d'ingresso al corso di Lettere. Ogni prova è fatta come il test vero:</p>
+
+  <table class="dati">
+    <tr><th>Domande</th><td>15 a scelta multipla</td></tr>
+    <tr><th>Tempo</th><td>20 minuti (la sezione di latino)</td></tr>
+    <tr><th>Argomenti</th><td>10 di morfologia + 5 di sintassi</td></tr>
+    <tr><th>Per superarlo</th><td>63 punti su 105</td></tr>
+  </table>
+
+  <blockquote>
+    <p><b>10 punti</b> per ogni risposta esatta di morfologia, <b>1 punto</b> per ogni risposta esatta di sintassi, 0 per le sbagliate o non date.</p>
+    <p>Nel test d'ingresso intero il latino è la terza di tre aree: 50 domande in 90 minuti in totale, con 20 minuti per il latino. Anche la prova per assolvere l'OFA di latino ha lo stesso formato e la stessa soglia, ed è in presenza dal 2026/27.</p>
+    <p>La «Simulazione del test di accesso» riporta le 15 domande di latino della simulazione del test di Lettere (L-10), con le soluzioni ufficiali; le spiegazioni sono aggiunte. Le altre domande sono esercizi originali costruiti sul formato ufficiale: le domande vere del test non sono pubbliche. Le simulazioni EOL 1–4 riprendono la formulazione delle domande della simulazione ufficiale del test di lingua latina («Data la forma…, una sola delle seguenti affermazioni è vera», «la forma corretta da inserire è»). Le simulazioni 6–10 coprono gli argomenti del programma del corso OFA: particolarità delle declinazioni, tipi di perfetto, pronomi indefiniti, semideponenti, supino, congiuntivi indipendenti, completive, periodo ipotetico.</p>
+  </blockquote>
+
+  <noscript><p><b>Il simulatore ha bisogno di JavaScript: attivalo nel browser per usarlo.</b></p></noscript>
+
+  <h3>Scegli una simulazione:</h3>
+  <p><label class="spunta"><input type="checkbox" id="notime"> Senza limite di tempo</label><br>
+  <small>(il cronometro conta il tempo impiegato, ma non consegna da solo; dopo ogni risposta premi "Controlla" e vedi subito se è giusta, con la spiegazione)</small></p>
+  <ul class="elenco" id="sims"></ul>
+
+  <h3>Esercizi per argomento:</h3>
+  <p>Un argomento alla volta, tutte le domande su quel tema in ordine casuale, senza limite di tempo e con la spiegazione dopo ogni risposta.</p>
+  <ul class="elenco" id="topics"></ul>
+
+  <p><a href="{{ '/progetti/' | relative_url }}">&lt;&lt; Torna ai progetti</a></p>
+</div>
+
+<div id="test" hidden>
+  <div class="barra">
+    <b id="tname"></b>
+    <span id="timer">20:00</span>
+    <button type="button" id="submit">Consegna</button>
+  </div>
+
+  <div class="numeri" id="grid"></div>
+
+  <fieldset>
+    <legend id="kind"></legend>
+    <p class="q" id="qtext"></p>
+    <div class="opzioni" id="opts"></div>
+    <p id="checkrow" hidden><button type="button" id="check">Controlla risposta</button></p>
+    <div class="aiuto" id="aiuto" aria-live="polite"></div>
+  </fieldset>
+
+  <p class="comandi">
+    <button type="button" id="prev">&lt;&lt; Precedente</button>
+    <button type="button" id="clear">Togli risposta</button>
+    <button type="button" id="next">Successiva &gt;&gt;</button>
+  </p>
+</div>
+
+<div id="res" hidden>
+  <h2 id="verdict"></h2>
+  <table class="dati" id="score"></table>
+  <p id="tip"></p>
+  <p class="comandi">
+    <button type="button" id="again">Rifai questa simulazione</button>
+    <button type="button" id="home2">Tutte le simulazioni</button>
+  </p>
+  <hr>
+  <h3>Correzione:</h3>
+  <ol class="correzione" id="review"></ol>
+  <p><button type="button" class="link" id="home3">&lt;&lt; Torna a tutte le simulazioni</button></p>
+</div>
+
+</article>
+
+<script>window.OFA_DATI = {{ site.data.ofa | jsonify | replace: '</', '<\/' }};</script>
+<script src="{{ '/assets/simulofa-latino.js' | relative_url }}"></script>

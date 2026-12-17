@@ -1,0 +1,18 @@
+{%- comment -%}
+  Il menu [ Home | Blog | ... ] delle pagine interne. Le voci sono in _config.yml.
+  La voce della sezione in cui ti trovi è in grassetto (per i post è "Blog").
+{%- endcomment -%}
+<nav class="nav" aria-label="Principale">
+    <p>[
+{%- for voce in site.menu -%}
+  {%- assign corrente = false -%}
+  {%- if voce.url == "/" -%}
+    {%- if page.url == "/" or page.url == "/index.html" -%}{%- assign corrente = true -%}{%- endif -%}
+  {%- else -%}
+    {%- assign inizio = page.url | slice: 0, voce.url.size -%}
+    {%- if inizio == voce.url -%}{%- assign corrente = true -%}{%- endif -%}
+  {%- endif -%}
+  {%- unless forloop.first %} |{% endunless %}
+  {% if corrente %}<a href="{{ voce.url | relative_url }}" aria-current="page"><b>{{ voce.titolo }}</b></a>{% else %}<a href="{{ voce.url | relative_url }}">{{ voce.titolo }}</a>{% endif %}
+{%- endfor %} ]</p>
+  </nav>

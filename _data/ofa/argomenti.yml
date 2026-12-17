@@ -1,0 +1,33 @@
+# Gli argomenti degli "esercizi per argomento", nell'ordine in cui compaiono sul sito.
+# sigla: la parola da scrivere in "argomento:" nelle domande (niente spazi, niente accenti).
+# nome: il titolo che compare sul sito.
+
+- sigla: declinazioni
+  nome: "Nomi e declinazioni"
+
+- sigla: aggettivi
+  nome: "Aggettivi, comparativi e avverbi"
+
+- sigla: pronomi
+  nome: "Pronomi"
+
+- sigla: coniugazione
+  nome: "Coniugazione: tempi e modi"
+
+- sigla: paradigmi
+  nome: "Paradigmi, perfetti, verbi irregolari e deponenti"
+
+- sigla: forme-nominali
+  nome: "Forme nominali: participio, infinito, gerundio, gerundivo, supino"
+
+- sigla: complementi
+  nome: "Casi e complementi"
+
+- sigla: costrutti
+  nome: "Ablativo assoluto, participio congiunto, perifrastiche, gerundio nella frase"
+
+- sigla: subordinate
+  nome: "Proposizioni subordinate"
+
+- sigla: principale
+  nome: "Modi nella principale e periodo ipotetico"

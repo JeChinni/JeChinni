@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      // Costruisce il sito in _site/ e lo ricostruisce a ogni salvataggio.
+      // baseurl vuoto perché Live Server serve il sito dalla radice (localhost:5500/).
+      "label": "Jekyll: anteprima",
+      "type": "shell",
+      "command": "jekyll build --watch --baseurl \"\"",
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    }
+  ]
+}

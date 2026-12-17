@@ -1,0 +1,15 @@
+{%- comment -%} L'elenco di tutti i post, dal più recente. Il primo ha la scritta NEW!. {%- endcomment -%}
+{%- if site.posts.size == 0 -%}
+<p><i>Ancora nessun post.</i></p>
+{%- else -%}
+<ul>
+{%- for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if forloop.first %} <span class="new">NEW!</span>{% endif %} - <i><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{% include data.html data=post.date %}</time></i>
+    {%- if post.description %}<br>
+    {{ post.description }}
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ul>
+{%- endif -%}

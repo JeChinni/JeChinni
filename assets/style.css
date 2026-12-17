@@ -1,0 +1,104 @@
+
+/* Palette colori */
+
+:root {
+  --bg: #b7b5ac;       /*Sfondo - Base 300*/
+  --text: #100F0F;   /* testo -  black */
+  --link: #1A4F8C;   /* link - Blu 700 */
+  --visited: #4F3685; /* link già visitato - Viola 700 */
+  --active: #C03E35;   /* link cliccato - Rosso 500 */
+  --new: #AF3029;      /* Scritte NEW / HOT Red 600 */
+  --nota: #000080;     /* Note*/
+  --pannello: #CECDC3; /* pulsanti in rilievo - Base 200 */
+  --spento: #6F6E69;   /* pulsanti disattivati - Base 600 */
+  --ok: #3D4C07;       /* risposte esatte - Verde 800 */
+  --errore: #6C201C;   /* risposte sbagliate - Rosso 800 */
+}
+
+body {
+  margin: 15px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Times New Roman", Times, serif;
+}
+
+a { color: var(--link); }
+a:visited { color: var(--visited); }
+a:active { color: var(--active); }
+
+/* Link "vai al contenuto" per tastiera e screen reader */
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 8px; top: 8px; background: var(--bg); padding: 4px; }
+
+/* Tre colonne: logo | titolo | spazio vuoto largo quanto il logo,
+   così il titolo resta al centro della pagina. */
+.head {
+  display: grid;
+  grid-template-columns: 80px 1fr 80px;
+  align-items: center;
+  gap: 8px 24px;
+}
+.head img { display: block; width: 80px; height: auto; }
+.head h1 { margin: 0; text-align: center; }
+
+/* Schermi stretti (telefono): logo sopra, titolo sotto, tutto centrato */
+@media (max-width: 600px) {
+  .head { grid-template-columns: 1fr; justify-items: center; }
+}
+
+.motto { text-align: center; font-style: italic; }
+sup.tm { font-size: .45em; font-style: normal; }
+
+/* Menu di testo in alto nelle pagine interne: [ Home | Blog | ... ] */
+.nav { text-align: center; }
+/* Telefono: più spazio tra le righe del menu, così col dito si tocca il link giusto */
+@media (max-width: 600px) {
+  .nav p { line-height: 2.2; }
+  .nav a { padding: 6px 2px; white-space: nowrap; }
+}
+
+/* Il cyber-menu della home: link di misure diverse, uno per riga */
+.menu p { margin: 14px 0; }
+.menu .big { font-size: 1.5em; }
+.menu .medium { font-size: 1.25em; }
+
+/* "NEW!" lampeggiante, come le GIF di una volta */
+.new {
+  display: inline-block;
+  margin-left: 2px;
+  vertical-align: 6px;
+  font: italic bold 15px/1 Arial, Helvetica, sans-serif;
+  color: var(--new);
+  text-shadow: 2px 2px 0 #ffffff;
+  transform: skewX(-8deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .new { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { visibility: hidden; } }
+}
+
+/* I post: centrata alla pagine - Larghezza 720px */
+article {
+  max-width: 720px;
+  margin: 0 auto;
+  overflow-wrap: anywhere; /* va a capo */
+}
+/* Il codice in blocchi non va a capo: se è largo, scorre di lato dentro la colonna */
+article pre { overflow-x: auto; }
+/* Le immagini grandi non escono dalla colonna */
+article img { max-width: 100%; height: auto; }
+
+/*Note ( > )*/
+blockquote {
+  margin: 1em 0 1em 8px;
+  padding: 2px 0 2px 16px;
+  border-left: 4px solid var(--nota);
+}
+/* Niente spazio vuoto sopra e sotto il testo: la linetta è alta quanto le righe */
+blockquote > :first-child { margin-top: 0; }
+blockquote > :last-child { margin-bottom: 0; }
+
+/* Piè di pagina */
+.foot { text-align: center; }
+.foot h3 { font-size: 1.4em; }
+.legal { font-size: 12px; text-align: center; }
