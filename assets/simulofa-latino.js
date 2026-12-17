@@ -21,6 +21,10 @@
   const morf = q => q.tipo === 'morfologia';
   const NOMI = Object.fromEntries(D.argomenti.map(a => [a.sigla, a.nome]));
   const TUTTE = [...D.simulazioni.flatMap(s => s.domande), ...(D.extra || [])];
+  // Ogni risposta sbagliata è {risposta, perche}: una riga semplice "testo" (senza spiegazione) funziona lo stesso
+  for (const q of TUTTE) q.sbagliate = q.sbagliate.map(r => typeof r === 'string' ? { risposta: r, perche: '' } : r);
+  // Perché la risposta scelta è sbagliata (vuoto se non c'è la spiegazione)
+  const perche = x => (x.q.sbagliate.find(r => r.risposta === x.ans) || {}).perche || '';
   // Gli elenchi di domande usati più volte, calcolati una volta sola
   const MORF = TUTTE.filter(morf), SINT = TUTTE.filter(q => !morf(q));
   const PER_ARG = {};
@@ -89,10 +93,10 @@
     if (!qs.length) return;   // niente domande: resta sull'elenco
     st = {
       id, nome, arg, cur: 0, done: false,
-      timed: !arg && !$('notime').checked,   // senza tempo (e negli esercizi per argomento) si può controllare ogni risposta
+      timed: !arg && !$('notime').checked,   // in allenamento (e negli esercizi per argomento) ogni risposta viene corretta subito
       t0: Date.now(),
-      // visto: la risposta è già stata controllata, e non si può più cambiare
-      items: qs.map(q => ({ q, opts: mescola([...new Set([q.esatta, ...q.sbagliate])]), ans: null, visto: false }))
+      // visto: la risposta è già stata corretta, e non si può più cambiare
+      items: qs.map(q => ({ q, opts: mescola([...new Set([q.esatta, ...q.sbagliate.map(r => r.risposta)])]), ans: null, visto: false }))
     };
     $('tname').textContent = nome;
     clearInterval(tick);
@@ -106,7 +110,7 @@
 
   function aggiornaTimer() {
     const trascorso = Date.now() - st.t0, resto = Math.max(0, MINUTI * 60000 - trascorso);
-    $('timer').textContent = st.timed ? mmss(resto) : mmss(trascorso) + (st.arg ? '' : ' (senza limite)');
+    $('timer').textContent = st.timed ? mmss(resto) : mmss(trascorso) + (st.arg ? '' : ' (allenamento)');
     $('timer').classList.toggle('poco', st.timed && resto < 120000);
     if (st.timed && resto <= 0) finisci();
   }
@@ -149,41 +153,57 @@
       (st.arg ? '' : (morf(q) ? ' · Morfologia (10 punti)' : ' · Sintassi (1 punto)'));
     $('qtext').innerHTML = q.domanda;
     $('opts').innerHTML = it.opts.map((o, i) => {
-      // Dopo il controllo: la giusta in verde, quella scelta sbagliata in rosso e barrata
+      // Dopo la risposta (allenamento): la giusta in verde e quella scelta sbagliata in rosso e barrata
       const giusta = it.visto && o === q.esatta, sbagliata = it.visto && it.ans === o && o !== q.esatta;
       const cls = ['opt', giusta && 'giusta', sbagliata && 'sbagliata', it.visto && 'bloccata'].filter(Boolean).join(' ');
       return `<label class="${cls}"><input type="radio" name="risposta" value="${i}"${it.ans === o ? ' checked' : ''}${it.visto ? ' disabled' : ''}><span>${o}</span></label>`;
     }).join('');
-    // Scegliere una risposta non ridisegna le opzioni, così con le frecce della tastiera non si perde il segno
-    for (const r of $('opts').querySelectorAll('input')) r.onchange = () => {
-      it.ans = it.opts[+r.value];
-      $('check').disabled = false;
-      rimettiConsegna();
-      disegnaNumeri();
-    };
-    $('checkrow').hidden = st.timed || it.visto;
-    $('check').disabled = it.ans == null;
+    if (st.timed) {
+      // Test a tempo: scegliere una risposta non ridisegna le opzioni, così con le frecce della tastiera non si perde il segno
+      for (const r of $('opts').querySelectorAll('input')) r.onchange = () => {
+        it.ans = it.opts[+r.value];
+        rimettiConsegna();
+        disegnaNumeri();
+      };
+    } else if (!it.visto) {
+      // Allenamento: scegliere una risposta la corregge subito, poi si blocca
+      const conferma = r => {
+        if (it.visto) return;
+        it.ans = it.opts[+r.value];
+        it.visto = true;
+        disegnaDomanda();
+        $('next').focus();   // le risposte si bloccano: il cursore passa a "Successiva"
+      };
+      let freccia = false;   // con le frecce il browser sposta il segno da solo: lì si sceglie e basta, la conferma è Invio o Spazio
+      $('opts').onkeydown = e => {
+        freccia = e.key.startsWith('Arrow');
+        const r = $('opts').querySelector('input:checked');
+        if ((e.key === 'Enter' || e.key === ' ') && r) { e.preventDefault(); conferma(r); }
+      };
+      $('opts').onkeyup = () => { freccia = false; };
+      for (const lab of $('opts').querySelectorAll('label')) lab.onclick = e => {
+        if (e.detail > 0) conferma(lab.querySelector('input'));   // mouse o tocco, sul pallino o sul testo
+      };
+      for (const r of $('opts').querySelectorAll('input')) r.onchange = () => { if (!freccia) conferma(r); };
+    } else {
+      $('opts').onkeydown = $('opts').onkeyup = null;
+    }
     disegnaAiuto();
-    $('clear').disabled = it.visto;
+    $('clear').hidden = !st.timed;
     $('prev').disabled = st.cur === 0;
     $('next').textContent = st.cur === N - 1 ? 'Fine' : 'Successiva >>';
   }
 
-  // La riga sotto la domanda, dopo "Controlla": esatta o sbagliata, e perché
+  // La riga sotto la domanda, in allenamento: esatta o sbagliata, e perché
   function disegnaAiuto() {
     const it = st.items[st.cur], q = it.q;
     if (!it.visto) { $('aiuto').innerHTML = ''; return; }
     $('aiuto').innerHTML =
       (esatta(it) ? '<p><span class="ok">Esatta!</span></p>'
-          : `<p><span class="ko">Sbagliata.</span> La risposta esatta è: <b>${q.esatta}</b></p>`) +
+          : `<p><span class="ko">Sbagliata.</span> La risposta esatta è: <b>${q.esatta}</b></p>` +
+            (perche(it) ? `<p><b>${it.ans}</b> - ${perche(it)}</p>` : '')) +
       `<blockquote><p>${q.spiegazione}</p></blockquote>`;
   }
-
-  $('check').onclick = () => {
-    st.items[st.cur].visto = true;
-    disegnaDomanda();
-    $('next').focus();   // il pulsante "Controlla" sparisce: il cursore passa a "Successiva"
-  };
 
   $('prev').onclick = () => { st.cur--; disegnaDomanda(); };
   $('next').onclick = () => {
@@ -237,7 +257,7 @@
       return `<li>
         <p><i>${tipo}</i> &middot; <span class="${na ? 'na' : ok ? 'ok' : 'ko'}">${na ? 'Non data' : ok ? 'Esatta' : 'Sbagliata'}</span></p>
         <p class="q">${x.q.domanda}</p>
-        ${!ok && !na ? `<p>La tua risposta: <span class="ko">${x.ans}</span></p>` : ''}
+        ${!ok && !na ? `<p>La tua risposta: <span class="ko">${x.ans}</span>${perche(x) ? ' - ' + perche(x) : ''}</p>` : ''}
         <p><b>Risposta esatta:</b> ${x.q.esatta}</p>
         <blockquote><p>${x.q.spiegazione}</p></blockquote>
       </li>`;

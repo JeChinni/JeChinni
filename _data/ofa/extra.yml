@@ -8,11 +8,18 @@
 #     argomento: declinazioni          (una delle sigle scritte in argomenti.yml)
 #     domanda: "Il testo della domanda"
 #     esatta: "la risposta giusta"
-#     sbagliate:
-#       - "risposta sbagliata 1"
-#       - "risposta sbagliata 2"
-#       - "risposta sbagliata 3"
+#     sbagliate:                       (tre, ognuna con il suo perché)
+#       - risposta: "risposta sbagliata 1"
+#         perche: "Perché questa è sbagliata: che cosa è davvero, o perché non esiste."
+#       - risposta: "risposta sbagliata 2"
+#         perche: "..."
+#       - risposta: "risposta sbagliata 3"
+#         perche: "..."
 #     spiegazione: "Perché la risposta giusta è quella."
+#
+# Chi sbaglia vede il "perche" della risposta che ha scelto, poi la "spiegazione".
+# Se manca il "perche" il simulatore funziona lo stesso (basta scrivere solo "testo" tra virgolette),
+# ma chi sbaglia non vede la spiegazione della sua risposta: meglio scriverlo sempre.
 #
 # Le risposte vengono mescolate da sole ogni volta. Per il corsivo scrivi <i>parola</i>.
 # Metti sempre il testo tra virgolette "...". Se nel testo servono le virgolette doppie,
@@ -23,9 +30,12 @@
   domanda: "<i>Dicat aliquis</i> è un congiuntivo:"
   esatta: "potenziale"
   sbagliate:
-    - "esortativo"
-    - "ottativo"
-    - "dubitativo"
+    - risposta: "esortativo"
+      perche: "L'esortativo è un invito o un comando (<i>eamus</i>): qui non si invita nessuno, si dice che qualcuno potrebbe parlare."
+    - risposta: "ottativo"
+      perche: "L'ottativo esprime un desiderio e di solito ha <i>utinam</i>: qui non c'è nessun desiderio."
+    - risposta: "dubitativo"
+      perche: "Il dubitativo è una domanda (<i>quid faciam?</i>): <i>dicat aliquis</i> non lo è."
   spiegazione: "Il congiuntivo potenziale presenta un'azione come possibile: «qualcuno potrebbe dire». La negazione è <i>non</i>."
 
 - tipo: sintassi
@@ -33,9 +43,12 @@
   domanda: "<i>Ne feceris!</i> esprime:"
   esatta: "un divieto"
   sbagliate:
-    - "un augurio"
-    - "un dubbio"
-    - "una concessione"
+    - risposta: "un augurio"
+      perche: "L'augurio si esprime con <i>utinam</i> e il congiuntivo: <i>ne</i> + perfetto è un divieto."
+    - risposta: "un dubbio"
+      perche: "Il dubbio si esprime con una domanda al congiuntivo (<i>quid faciam?</i>)."
+    - risposta: "una concessione"
+      perche: "La concessione ammette una cosa (<i>sint divites</i>): <i>ne</i> + perfetto è un divieto."
   spiegazione: "<i>Ne</i> + congiuntivo perfetto di 2ª persona è l'imperativo negativo (congiuntivo proibitivo): «Non farlo!»."
 
 - tipo: sintassi
@@ -43,9 +56,12 @@
   domanda: "<i>Utinam viveret!</i> esprime:"
   esatta: "un desiderio irrealizzabile nel presente"
   sbagliate:
-    - "un desiderio realizzabile"
-    - "un desiderio irrealizzabile nel passato"
-    - "un comando"
+    - risposta: "un desiderio realizzabile"
+      perche: "Il desiderio realizzabile ha il congiuntivo presente (<i>utinam vivat</i>)."
+    - risposta: "un desiderio irrealizzabile nel passato"
+      perche: "Nel passato il desiderio irrealizzabile ha il piuccheperfetto (<i>utinam vixisset</i>)."
+    - risposta: "un comando"
+      perche: "Il comando si esprime con l'imperativo: <i>utinam</i> introduce un desiderio."
   spiegazione: "<i>Utinam</i> + congiuntivo imperfetto = desiderio irrealizzabile nel presente («Magari fosse vivo!»). Nel passato si usa il piuccheperfetto (<i>vixisset</i>)."
 
 - tipo: sintassi
@@ -53,9 +69,12 @@
   domanda: "<i>Num hoc credis?</i> si aspetta una risposta:"
   esatta: "negativa"
   sbagliate:
-    - "affermativa"
-    - "neutra"
-    - "non è una domanda"
+    - risposta: "affermativa"
+      perche: "La risposta affermativa è attesa con <i>nonne</i>."
+    - risposta: "neutra"
+      perche: "La domanda neutra ha l'enclitica <i>-ne</i>."
+    - risposta: "non è una domanda"
+      perche: "È una domanda: <i>num</i> è una particella interrogativa."
   spiegazione: "<i>Num</i> introduce una domanda retorica che si aspetta «no»: «Forse che credi questo?»."
 
 - tipo: sintassi
@@ -63,9 +82,12 @@
   domanda: "<i>Sint sane divites</i> si traduce:"
   esatta: "Siano pure ricchi"
   sbagliate:
-    - "Che siano ricchi!"
-    - "Sarebbero ricchi"
-    - "Forse sono ricchi?"
+    - risposta: "Che siano ricchi!"
+      perche: "«Che siano ricchi!» è un augurio o un invito: <i>sint sane divites</i> ammette un fatto per ipotesi."
+    - risposta: "Sarebbero ricchi"
+      perche: "«Sarebbero ricchi» è un condizionale (potenziale): il congiuntivo concessivo ammette un fatto senza chiedersi se sia possibile."
+    - risposta: "Forse sono ricchi?"
+      perche: "È una domanda: <i>sint sane divites</i> è un'affermazione."
   spiegazione: "Congiuntivo concessivo: si ammette un fatto per ipotesi, spesso con <i>sane</i> o <i>licet</i>. La negazione è <i>ne</i>."
 
 - tipo: sintassi
@@ -73,9 +95,12 @@
   domanda: "<i>Si hoc diceres, errares</i> è un periodo ipotetico:"
   esatta: "dell'irrealtà nel presente"
   sbagliate:
-    - "della possibilità"
-    - "della realtà"
-    - "dell'irrealtà nel passato"
+    - risposta: "della possibilità"
+      perche: "La possibilità ha il congiuntivo presente (<i>si hoc dicas, erres</i>)."
+    - risposta: "della realtà"
+      perche: "La realtà vuole l'indicativo."
+    - risposta: "dell'irrealtà nel passato"
+      perche: "L'irrealtà nel passato ha il piuccheperfetto (<i>si hoc dixisses, erravisses</i>)."
   spiegazione: "Congiuntivo imperfetto in protasi e apodosi: «se dicessi questo (ma non lo dici), sbaglieresti»."
 
 - tipo: sintassi
@@ -83,9 +108,12 @@
   domanda: "In <i>Romae vivo</i>, la forma <i>Romae</i> esprime:"
   esatta: "stato in luogo (locativo)"
   sbagliate:
-    - "moto a luogo"
-    - "specificazione"
-    - "termine"
+    - risposta: "moto a luogo"
+      perche: "Il moto a luogo con i nomi di città si esprime con l'accusativo (<i>Romam</i>)."
+    - risposta: "specificazione"
+      perche: "<i>Romae</i> è anche un genitivo (<i>moenia Romae</i>), ma con <i>vivo</i> è un locativo."
+    - risposta: "termine"
+      perche: "<i>Romae</i> è anche un dativo («a Roma» come destinatario), ma con <i>vivo</i> indica il luogo: è un locativo."
   spiegazione: "Con i nomi di città singolari della 1ª e 2ª declinazione lo stato in luogo si esprime con il locativo: <i>Romae</i> «a Roma», <i>Mediolani</i> «a Milano»."
 
 - tipo: sintassi
@@ -93,9 +121,12 @@
   domanda: "In <i>Athenis discessit</i>, la forma <i>Athenis</i> esprime:"
   esatta: "moto da luogo"
   sbagliate:
-    - "stato in luogo"
-    - "moto a luogo"
-    - "moto per luogo"
+    - risposta: "stato in luogo"
+      perche: "<i>Athenis</i> potrebbe indicare anche lo stato in luogo (<i>Athenis vivo</i>), ma con <i>discessit</i> («partì») indica da dove si parte: è l'ablativo semplice di moto da luogo."
+    - risposta: "moto a luogo"
+      perche: "Il moto a luogo con i nomi di città si esprime con l'accusativo (<i>Athenas</i>)."
+    - risposta: "moto per luogo"
+      perche: "Il moto per luogo si esprime con <i>per</i> + accusativo: qui il verbo indica una partenza."
   spiegazione: "Con i nomi di città il moto da luogo è in ablativo semplice. Il verbo <i>discedo</i> («partire») chiarisce che si tratta di moto da luogo."
 
 - tipo: sintassi
@@ -103,9 +134,12 @@
   domanda: "<i>Eo anno</i> esprime:"
   esatta: "tempo determinato"
   sbagliate:
-    - "tempo continuato"
-    - "causa"
-    - "mezzo"
+    - risposta: "tempo continuato"
+      perche: "Il tempo continuato risponde a «per quanto tempo» e vuole l'accusativo (<i>tres annos</i>)."
+    - risposta: "causa"
+      perche: "La causa risponde a «perché»: <i>eo anno</i> risponde a «quando»."
+    - risposta: "mezzo"
+      perche: "Il mezzo indica uno strumento (<i>gladio</i>): un anno non è uno strumento."
   spiegazione: "Il tempo determinato (quando?) si esprime con l'ablativo semplice: «in quell'anno»."
 
 - tipo: sintassi
@@ -113,9 +147,12 @@
   domanda: "In <i>Hostes gladiis pugnant</i>, <i>gladiis</i> è un complemento:"
   esatta: "di mezzo"
   sbagliate:
-    - "di compagnia"
-    - "di modo"
-    - "di causa"
+    - risposta: "di compagnia"
+      perche: "La compagnia vuole <i>cum</i> + ablativo e riguarda di solito persone."
+    - risposta: "di modo"
+      perche: "Il modo indica come si agisce (<i>magno labore</i>): <i>gladiis</i> indica lo strumento."
+    - risposta: "di causa"
+      perche: "La causa indica perché si agisce (<i>morbo</i>): <i>gladiis</i> indica lo strumento."
   spiegazione: "Lo strumento con cui si compie un'azione (cosa) si esprime con l'ablativo semplice."
 
 - tipo: sintassi
@@ -123,19 +160,25 @@
   domanda: "In <i>amor patriae</i>, <i>patriae</i> è un genitivo:"
   esatta: "oggettivo"
   sbagliate:
-    - "soggettivo"
-    - "partitivo"
-    - "di qualità"
-  spiegazione: "La patria è l'oggetto dell'amore («l'amore verso la patria»): genitivo oggettivo. In <i>amor matris</i> «l'amore della madre (per il figlio)» sarebbe soggettivo."
+    - risposta: "soggettivo"
+      perche: "Il genitivo soggettivo indica chi compie l'azione o prova il sentimento (<i>adventus Caesaris</i>, «l'arrivo di Cesare»): la patria non ama, è amata."
+    - risposta: "partitivo"
+      perche: "Il partitivo indica l'insieme da cui si prende una parte (<i>pars militum</i>): <i>patriae</i> non è un insieme."
+    - risposta: "di qualità"
+      perche: "Il genitivo di qualità indica una caratteristica (<i>vir magnae virtutis</i>): <i>patriae</i> non è una qualità di <i>amor</i>."
+  spiegazione: "La patria è l'oggetto dell'amore («l'amore verso la patria»): genitivo oggettivo. In <i>adventus Caesaris</i> «l'arrivo di Cesare» sarebbe soggettivo (è Cesare che arriva)."
 
 - tipo: morfologia
   argomento: forme-nominali
   domanda: "<i>Capiendus, -a, -um</i> è:"
   esatta: "il gerundivo di <i>capio</i>"
   sbagliate:
-    - "il participio presente di <i>capio</i>"
-    - "il participio futuro di <i>capio</i>"
-    - "il supino di <i>capio</i>"
+    - risposta: "il participio presente di <i>capio</i>"
+      perche: "Il participio presente è <i>capiens</i>."
+    - risposta: "il participio futuro di <i>capio</i>"
+      perche: "Il participio futuro è <i>capturus</i>."
+    - risposta: "il supino di <i>capio</i>"
+      perche: "Il supino è <i>captum</i> (o <i>captu</i>) e non si declina."
   spiegazione: "Nei verbi in <i>-io</i> il gerundivo conserva la <i>i</i>: <i>capiendus</i>. Il participio futuro è <i>capturus</i>, il supino <i>captum</i>."
 
 - tipo: morfologia
@@ -143,9 +186,12 @@
   domanda: "Il supino attivo di <i>video</i> è:"
   esatta: "visum"
   sbagliate:
-    - "videtum"
-    - "vidisum"
-    - "visurus"
+    - risposta: "videtum"
+      perche: "<i>Videtum</i> non esiste: supino e participio perfetto hanno lo stesso tema, <i>vis-</i>."
+    - risposta: "vidisum"
+      perche: "<i>Vidisum</i> non esiste: il supino si forma da <i>vis-</i>, non dal perfetto <i>vidi</i>."
+    - risposta: "visurus"
+      perche: "<i>Visurus</i> è il participio futuro, non il supino."
   spiegazione: "Paradigma: <i>video, vides, vidi, visum, videre</i>. <i>Visurus</i> è il participio futuro."
 
 - tipo: morfologia
@@ -153,9 +199,12 @@
   domanda: "<i>Ad legendum</i> contiene:"
   esatta: "l'accusativo del gerundio"
   sbagliate:
-    - "il nominativo del gerundivo"
-    - "il supino"
-    - "l'infinito"
+    - risposta: "il nominativo del gerundivo"
+      perche: "Il gerundivo è un aggettivo che concorda con un nome (<i>legendus liber</i>): qui non c'è nessun nome, e <i>legendum</i> dopo <i>ad</i> è l'accusativo del gerundio."
+    - risposta: "il supino"
+      perche: "Il supino è <i>lectum</i>: <i>legendum</i> è un gerundio."
+    - risposta: "l'infinito"
+      perche: "L'infinito è <i>legere</i>."
   spiegazione: "Il gerundio si declina nei casi obliqui; l'accusativo si usa solo dopo preposizione, soprattutto <i>ad</i> con valore finale."
 
 - tipo: sintassi
@@ -163,9 +212,12 @@
   domanda: "<i>Cum Caesar fortis esset, tamen fugit</i> si traduce:"
   esatta: "Benché Cesare fosse coraggioso, tuttavia fuggì"
   sbagliate:
-    - "Poiché Cesare era coraggioso, fuggì"
-    - "Quando Cesare fu coraggioso, fuggì"
-    - "Con Cesare coraggioso, fuggì"
+    - risposta: "Poiché Cesare era coraggioso, fuggì"
+      perche: "«Poiché» sarebbe un <i>cum</i> causale: <i>tamen</i> nella principale indica un contrasto."
+    - risposta: "Quando Cesare fu coraggioso, fuggì"
+      perche: "«Quando fu» sarebbe un <i>cum</i> temporale: <i>tamen</i> nella principale indica un contrasto, quindi il valore è concessivo."
+    - risposta: "Con Cesare coraggioso, fuggì"
+      perche: "<i>Cum</i> + congiuntivo è una congiunzione, non la preposizione «con», e <i>tamen</i> introduce un contrasto."
   spiegazione: "<i>Cum</i> + congiuntivo con <i>tamen</i> nella principale ha valore concessivo."
 
 - tipo: sintassi
@@ -173,9 +225,12 @@
   domanda: "<i>Licet omnes fremant, dicam quod sentio</i> si traduce:"
   esatta: "Anche se tutti protestano, dirò ciò che penso"
   sbagliate:
-    - "Poiché tutti protestano, dirò ciò che penso"
-    - "È lecito che tutti protestino"
-    - "Se tutti protestassero, direi ciò che penso"
+    - risposta: "Poiché tutti protestano, dirò ciò che penso"
+      perche: "<i>Licet</i> + congiuntivo non è causale: ammette un fatto («anche se»)."
+    - risposta: "È lecito che tutti protestino"
+      perche: "Trasforma <i>licet</i> nel verbo «è lecito» e ignora che la frase continua con una principale (<i>dicam</i>): è una concessiva."
+    - risposta: "Se tutti protestassero, direi ciò che penso"
+      perche: "«Se tutti protestassero» è un periodo ipotetico, che vorrebbe <i>si</i> + congiuntivo: <i>licet</i> + congiuntivo non introduce un'ipotesi, ma ammette un fatto («anche se»)."
   spiegazione: "<i>Licet</i> + congiuntivo introduce una concessiva («anche se, ammesso che»)."
 
 - tipo: sintassi
@@ -183,9 +238,12 @@
   domanda: "<i>Postquam Caesar venit, hostes fugerunt</i> si traduce:"
   esatta: "Dopo che Cesare arrivò, i nemici fuggirono"
   sbagliate:
-    - "Prima che Cesare arrivasse, i nemici fuggirono"
-    - "Mentre Cesare arrivava, i nemici fuggirono"
-    - "Benché Cesare fosse arrivato, i nemici fuggirono"
+    - risposta: "Prima che Cesare arrivasse, i nemici fuggirono"
+      perche: "«Prima che» si esprime con <i>antequam</i> o <i>priusquam</i>."
+    - risposta: "Mentre Cesare arrivava, i nemici fuggirono"
+      perche: "«Mentre» si esprime con <i>dum</i> o <i>cum</i>: <i>postquam</i> indica un'azione precedente."
+    - risposta: "Benché Cesare fosse arrivato, i nemici fuggirono"
+      perche: "«Benché» si esprime con <i>quamquam</i> o <i>quamvis</i>: <i>postquam</i> è temporale."
   spiegazione: "<i>Postquam</i> si costruisce di solito con l'indicativo perfetto, anche dove l'italiano userebbe un trapassato."
 
 - tipo: sintassi
@@ -193,7 +251,10 @@
   domanda: "In <i>Ut Romam venit, consules convocavit</i>, <i>ut</i> + indicativo significa:"
   esatta: "appena, quando"
   sbagliate:
-    - "affinché"
-    - "così che"
-    - "benché"
+    - risposta: "affinché"
+      perche: "«Affinché» è <i>ut</i> + congiuntivo (finale): qui il verbo è all'indicativo (<i>venit</i>)."
+    - risposta: "così che"
+      perche: "«Così che» è <i>ut</i> + congiuntivo consecutivo, di solito con <i>tam</i> o <i>ita</i>: qui il verbo è all'indicativo."
+    - risposta: "benché"
+      perche: "«Benché» si esprime con <i>quamquam</i> o <i>quamvis</i>: <i>ut</i> con l'indicativo è temporale."
   spiegazione: "<i>Ut</i> con l'indicativo ha valore temporale («appena») o comparativo («come»); con il congiuntivo è finale o consecutivo."

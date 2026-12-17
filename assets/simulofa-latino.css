@@ -107,7 +107,7 @@
 .ofa .opt input { flex: none; width: 18px; height: 18px; margin: 3px 0 0; }
 .ofa .opt:has(input:checked) { font-weight: bold; }
 
-/* Senza tempo, dopo "Controlla" */
+/* Allenamento, dopo la risposta */
 .ofa .opt.bloccata { cursor: default; }
 .ofa .aiuto > p { margin: 12px 0 4px; }
 

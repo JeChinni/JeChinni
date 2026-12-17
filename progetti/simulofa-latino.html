@@ -30,12 +30,11 @@ css: /assets/simulofa-latino.css
   <noscript><p><b>Il simulatore ha bisogno di JavaScript: attivalo nel browser per usarlo.</b></p></noscript>
 
   <h3>Scegli una simulazione:</h3>
-  <p><label class="spunta"><input type="checkbox" id="notime"> Senza limite di tempo</label><br>
-  <small>(il cronometro conta il tempo impiegato, ma non consegna da solo; dopo ogni risposta premi "Controlla" e vedi subito se è giusta, con la spiegazione)</small></p>
+  <p><label class="spunta"><input type="checkbox" id="notime"> Modalità allenamento</label></p>
   <ul class="elenco" id="sims"></ul>
 
   <h3>Esercizi per argomento:</h3>
-  <p>Un argomento alla volta, tutte le domande su quel tema in ordine casuale, senza limite di tempo e con la spiegazione dopo ogni risposta.</p>
+  <p>Un argomento alla volta, tutte le domande su quel tema in ordine casuale, senza limite di tempo e con la correzione e la spiegazione appena rispondi.</p>
   <ul class="elenco" id="topics"></ul>
 
   <p><a href="{{ '/progetti/' | relative_url }}">&lt;&lt; Torna ai progetti</a></p>
@@ -54,7 +53,6 @@ css: /assets/simulofa-latino.css
     <legend id="kind"></legend>
     <p class="q" id="qtext"></p>
     <div class="opzioni" id="opts"></div>
-    <p id="checkrow" hidden><button type="button" id="check">Controlla risposta</button></p>
     <div class="aiuto" id="aiuto" aria-live="polite"></div>
   </fieldset>
 
